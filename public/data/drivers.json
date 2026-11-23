@@ -21,12 +21,12 @@
       "starts": 6
     },
     "allTime": {
-      "wins": 14,
-      "podiums": 25,
-      "poles": 11,
-      "fastestLaps": 15,
+      "wins": 5,
+      "podiums": 6,
+      "poles": 4,
+      "fastestLaps": 4,
       "championships": 0,
-      "starts": 50
+      "starts": 12
     },
     "seasonStats": [
       {
@@ -207,12 +207,12 @@
       "starts": 7
     },
     "allTime": {
-      "wins": 19,
-      "podiums": 50,
-      "poles": 21,
-      "fastestLaps": 12,
+      "wins": 106,
+      "podiums": 204,
+      "poles": 104,
+      "fastestLaps": 66,
       "championships": 7,
-      "starts": 107
+      "starts": 375
     },
     "seasonStats": [
       {
@@ -393,12 +393,12 @@
       "starts": 6
     },
     "allTime": {
-      "wins": 2,
-      "podiums": 13,
-      "poles": 4,
-      "fastestLaps": 6,
+      "wins": 4,
+      "podiums": 15,
+      "poles": 7,
+      "fastestLaps": 8,
       "championships": 0,
-      "starts": 106
+      "starts": 136
     },
     "seasonStats": [
       {
@@ -579,12 +579,12 @@
       "starts": 6
     },
     "allTime": {
-      "wins": 5,
-      "podiums": 25,
-      "poles": 17,
-      "fastestLaps": 7,
+      "wins": 8,
+      "podiums": 34,
+      "poles": 23,
+      "fastestLaps": 10,
       "championships": 0,
-      "starts": 106
+      "starts": 166
     },
     "seasonStats": [
       {
@@ -765,12 +765,12 @@
       "starts": 4
     },
     "allTime": {
-      "wins": 9,
-      "podiums": 30,
-      "poles": 6,
-      "fastestLaps": 9,
+      "wins": 2,
+      "podiums": 10,
+      "poles": 0,
+      "fastestLaps": 3,
       "championships": 0,
-      "starts": 94
+      "starts": 64
     },
     "seasonStats": [
       {
@@ -951,12 +951,12 @@
       "starts": 4
     },
     "allTime": {
-      "wins": 0,
-      "podiums": 14,
-      "poles": 1,
-      "fastestLaps": 6,
+      "wins": 6,
+      "podiums": 24,
+      "poles": 7,
+      "fastestLaps": 13,
       "championships": 1,
-      "starts": 104
+      "starts": 142
     },
     "seasonStats": [
       {
@@ -1137,12 +1137,12 @@
       "starts": 0
     },
     "allTime": {
-      "wins": 0,
-      "podiums": 2,
-      "poles": 0,
-      "fastestLaps": 0,
+      "wins": 62,
+      "podiums": 110,
+      "poles": 42,
+      "fastestLaps": 32,
       "championships": 4,
-      "starts": 100
+      "starts": 222
     },
     "seasonStats": [
       {
@@ -1324,11 +1324,11 @@
     },
     "allTime": {
       "wins": 0,
-      "podiums": 4,
+      "podiums": 1,
       "poles": 0,
       "fastestLaps": 0,
       "championships": 0,
-      "starts": 45
+      "starts": 28
     },
     "seasonStats": [
       {
@@ -1514,7 +1514,7 @@
       "poles": 0,
       "fastestLaps": 0,
       "championships": 0,
-      "starts": 59
+      "starts": 32
     },
     "seasonStats": [
       {
@@ -1696,11 +1696,11 @@
     },
     "allTime": {
       "wins": 1,
-      "podiums": 4,
+      "podiums": 6,
       "poles": 0,
       "fastestLaps": 3,
       "championships": 0,
-      "starts": 104
+      "starts": 172
     },
     "seasonStats": [
       {
@@ -1886,7 +1886,7 @@
       "poles": 0,
       "fastestLaps": 0,
       "championships": 0,
-      "starts": 47
+      "starts": 24
     },
     "seasonStats": [
       {
@@ -2072,7 +2072,7 @@
       "poles": 0,
       "fastestLaps": 0,
       "championships": 0,
-      "starts": 51
+      "starts": 28
     },
     "seasonStats": [
       {
@@ -2439,12 +2439,12 @@
       "starts": 3
     },
     "allTime": {
-      "wins": 0,
-      "podiums": 0,
-      "poles": 0,
-      "fastestLaps": 0,
+      "wins": 3,
+      "podiums": 20,
+      "poles": 5,
+      "fastestLaps": 4,
       "championships": 0,
-      "starts": 103
+      "starts": 213
     },
     "seasonStats": [
       {
@@ -2628,9 +2628,9 @@
       "wins": 0,
       "podiums": 2,
       "poles": 0,
-      "fastestLaps": 0,
+      "fastestLaps": 1,
       "championships": 0,
-      "starts": 103
+      "starts": 117
     },
     "seasonStats": [
       {
@@ -2812,11 +2812,11 @@
     },
     "allTime": {
       "wins": 1,
-      "podiums": 2,
+      "podiums": 3,
       "poles": 0,
-      "fastestLaps": 0,
+      "fastestLaps": 1,
       "championships": 0,
-      "starts": 103
+      "starts": 171
     },
     "seasonStats": [
       {
@@ -3002,7 +3002,7 @@
       "poles": 0,
       "fastestLaps": 0,
       "championships": 0,
-      "starts": 47
+      "starts": 9
     },
     "seasonStats": [
       {
@@ -3183,12 +3183,12 @@
       "starts": 2
     },
     "allTime": {
-      "wins": 18,
-      "podiums": 45,
-      "poles": 18,
-      "fastestLaps": 9,
+      "wins": 32,
+      "podiums": 106,
+      "poles": 22,
+      "fastestLaps": 24,
       "championships": 2,
-      "starts": 102
+      "starts": 402
     },
     "seasonStats": [
       {
@@ -3374,7 +3374,7 @@
       "poles": 1,
       "fastestLaps": 0,
       "championships": 0,
-      "starts": 100
+      "starts": 174
     },
     "seasonStats": [
       {
@@ -3560,7 +3560,7 @@
       "poles": 1,
       "fastestLaps": 2,
       "championships": 0,
-      "starts": 103
+      "starts": 249
     },
     "seasonStats": [
       {
@@ -3741,12 +3741,12 @@
       "starts": 3
     },
     "allTime": {
-      "wins": 0,
-      "podiums": 5,
-      "poles": 0,
-      "fastestLaps": 3,
+      "wins": 6,
+      "podiums": 39,
+      "poles": 3,
+      "fastestLaps": 12,
       "championships": 0,
-      "starts": 103
+      "starts": 290
     },
     "seasonStats": [
       {
@@ -3927,12 +3927,12 @@
       "starts": 0
     },
     "allTime": {
-      "wins": 3,
-      "podiums": 23,
-      "poles": 4,
-      "fastestLaps": 4,
+      "wins": 10,
+      "podiums": 67,
+      "poles": 20,
+      "fastestLaps": 19,
       "championships": 0,
-      "starts": 100
+      "starts": 252
     },
     "seasonStats": [
       {
