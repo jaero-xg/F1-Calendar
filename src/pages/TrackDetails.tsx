@@ -118,7 +118,6 @@ export default function TrackDetails() {
         >
           <div className="border border-f1-border overflow-hidden rounded-xl bg-f1-card">
             <div className="p-4 sm:p-6 md:p-8">
-              {/* META INFORMATION */}
               <div className="flex flex-wrap items-center gap-2 mb-4">
                 <span
                   className={`px-2 py-1 text-[9px] sm:text-[10px] font-medium uppercase tracking-wider rounded ${
