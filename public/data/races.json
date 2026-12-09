@@ -1,7 +1,5 @@
-
 [
   {
-<<<<<<< HEAD
     "id": "bahrain",
     "round": 0,
     "name": "Bahrain Grand Prix",
@@ -32,11 +30,10 @@
     "isSaturday": false,
     "trackId": "jeddah",
     "cancellationReason": "Cancelled due to the 2026 Iran–Middle East conflict",
-    "sessions": []
+    "sessions": [],
+    "circuitSvg": "/circuits/Saudi-Arabia.svg"
   },
   {
-=======
->>>>>>> 554b9fb (major update for the end of the 2026 season)
     "id": "australia",
     "round": 1,
     "name": "Australian Grand Prix",
@@ -52,7 +49,6 @@
     "winner": "George Russell",
     "fastestLap": "Max Verstappen",
     "polePosition": "George Russell",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "aus-fp1",
@@ -94,11 +90,8 @@
         "duration": "58 laps",
         "status": "completed"
       }
-    ]
-=======
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Australia.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "china",
@@ -116,7 +109,6 @@
     "winner": "Kimi Antonelli",
     "fastestLap": "Kimi Antonelli",
     "polePosition": "Kimi Antonelli",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "chn-fp1",
@@ -158,11 +150,8 @@
         "duration": "56 laps",
         "status": "completed"
       }
-    ]
-=======
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/China.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "japan",
@@ -180,7 +169,6 @@
     "winner": "Kimi Antonelli",
     "fastestLap": "Kimi Antonelli",
     "polePosition": "Kimi Antonelli",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "jpn-fp1",
@@ -222,45 +210,8 @@
         "duration": "53 laps",
         "status": "completed"
       }
-    ]
-=======
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Suzuka.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
-  },
-  {
-    "id": "bahrain",
-    "round": 0,
-    "name": "Bahrain Grand Prix",
-    "circuit": "Bahrain International Circuit",
-    "location": "Sakhir",
-    "country": "Bahrain",
-    "date": "2026-04-10",
-    "endDate": "2026-04-12",
-    "status": "cancelled",
-    "isSprint": false,
-    "isSaturday": false,
-    "trackId": "bahrain",
-    "cancellationReason": "Cancelled before the event",
-    "sessions": [],
-    "circuitSvg": "/circuits/Bahrain.svg"
-  },
-  {
-    "id": "saudi-arabia",
-    "round": 0,
-    "name": "Saudi Arabian Grand Prix",
-    "circuit": "Jeddah Corniche Circuit",
-    "location": "Jeddah",
-    "country": "Saudi Arabia",
-    "date": "2026-04-17",
-    "endDate": "2026-04-19",
-    "status": "cancelled",
-    "isSprint": false,
-    "isSaturday": false,
-    "trackId": "jeddah",
-    "cancellationReason": "Cancelled before the event",
-    "sessions": [],
-    "circuitSvg": "/circuits/Saudi-Arabia.svg"
   },
   {
     "id": "miami",
@@ -278,7 +229,48 @@
     "winner": "Kimi Antonelli",
     "fastestLap": "Lando Norris",
     "polePosition": "Kimi Antonelli",
-    "sessions": [],
+    "sessions": [
+      {
+        "id": "mia-fp1",
+        "type": "FP1",
+        "day": "Fri",
+        "time": "12:00",
+        "duration": "60 min",
+        "status": "completed"
+      },
+      {
+        "id": "mia-sq",
+        "type": "Sprint Qualifying",
+        "day": "Fri",
+        "time": "16:30",
+        "duration": "45 min",
+        "status": "completed"
+      },
+      {
+        "id": "mia-sprint",
+        "type": "Sprint",
+        "day": "Sat",
+        "time": "12:00",
+        "duration": "19 laps",
+        "status": "completed"
+      },
+      {
+        "id": "mia-qu",
+        "type": "Qualifying",
+        "day": "Sat",
+        "time": "16:00",
+        "duration": "60 min",
+        "status": "completed"
+      },
+      {
+        "id": "mia-race",
+        "type": "Race",
+        "day": "Sun",
+        "time": "13:00",
+        "duration": "57 laps",
+        "status": "completed"
+      }
+    ],
     "circuitSvg": "/circuits/Miami.svg"
   },
   {
@@ -286,7 +278,7 @@
     "round": 5,
     "name": "Canadian Grand Prix",
     "circuit": "Circuit Gilles Villeneuve",
-    "location": "Montreal",
+    "location": "Montréal",
     "country": "Canada",
     "date": "2026-05-22",
     "endDate": "2026-05-24",
@@ -297,7 +289,6 @@
     "winner": "Kimi Antonelli",
     "fastestLap": "Kimi Antonelli",
     "polePosition": "George Russell",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "can-fp1",
@@ -339,11 +330,8 @@
         "duration": "68 laps",
         "status": "completed"
       }
-    ]
-=======
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Canada.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "monaco",
@@ -361,7 +349,48 @@
     "winner": "Kimi Antonelli",
     "fastestLap": "Kimi Antonelli",
     "polePosition": "Kimi Antonelli",
-    "sessions": [],
+    "sessions": [
+      {
+        "id": "mon-fp1",
+        "type": "FP1",
+        "day": "Fri",
+        "time": "13:30",
+        "duration": "60 min",
+        "status": "completed"
+      },
+      {
+        "id": "mon-fp2",
+        "type": "FP2",
+        "day": "Fri",
+        "time": "17:00",
+        "duration": "60 min",
+        "status": "completed"
+      },
+      {
+        "id": "mon-fp3",
+        "type": "FP3",
+        "day": "Sat",
+        "time": "12:30",
+        "duration": "60 min",
+        "status": "completed"
+      },
+      {
+        "id": "mon-qu",
+        "type": "Qualifying",
+        "day": "Sat",
+        "time": "16:00",
+        "duration": "60 min",
+        "status": "completed"
+      },
+      {
+        "id": "mon-race",
+        "type": "Race",
+        "day": "Sun",
+        "time": "15:00",
+        "duration": "78 laps",
+        "status": "completed"
+      }
+    ],
     "circuitSvg": "/circuits/Monaco.svg"
   },
   {
@@ -380,7 +409,6 @@
     "winner": "Lewis Hamilton",
     "fastestLap": "Lewis Hamilton",
     "polePosition": "George Russell",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "bar-fp1",
@@ -422,11 +450,8 @@
         "duration": "66 laps",
         "status": "completed"
       }
-    ]
-=======
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Barcelona.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "austria",
@@ -437,11 +462,10 @@
     "country": "Austria",
     "date": "2026-06-26",
     "endDate": "2026-06-28",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "red-bull-ring",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "aut-fp1",
@@ -483,14 +507,8 @@
         "duration": "71 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "George Russell",
-    "fastestLap": "Kimi Antonelli",
-    "polePosition": "George Russell",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Austria.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "britain",
@@ -501,11 +519,10 @@
     "country": "United Kingdom",
     "date": "2026-07-03",
     "endDate": "2026-07-05",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": true,
     "isSaturday": false,
     "trackId": "silverstone",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "gbr-fp1",
@@ -547,14 +564,8 @@
         "duration": "52 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Charles Leclerc",
-    "fastestLap": "Kimi Antonelli",
-    "polePosition": "Kimi Antonelli",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Britian.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "belgium",
@@ -565,11 +576,10 @@
     "country": "Belgium",
     "date": "2026-07-17",
     "endDate": "2026-07-19",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "spa",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "bel-fp1",
@@ -611,14 +621,8 @@
         "duration": "44 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Kimi Antonelli",
-    "fastestLap": "Lando Norris",
-    "polePosition": "Kimi Antonelli",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Belgium.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "hungary",
@@ -629,11 +633,10 @@
     "country": "Hungary",
     "date": "2026-07-24",
     "endDate": "2026-07-26",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "hungaroring",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "hun-fp1",
@@ -675,14 +678,8 @@
         "duration": "70 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Lando Norris",
-    "fastestLap": "Charles Leclerc",
-    "polePosition": "Lando Norris",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Hungary.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "netherlands",
@@ -693,11 +690,10 @@
     "country": "Netherlands",
     "date": "2026-08-21",
     "endDate": "2026-08-23",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": true,
     "isSaturday": false,
     "trackId": "zandvoort",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "ned-fp1",
@@ -739,14 +735,8 @@
         "duration": "72 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Lando Norris",
-    "fastestLap": "Charles Leclerc",
-    "polePosition": "Lando Norris",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Zandvoort.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "italy",
@@ -757,11 +747,10 @@
     "country": "Italy",
     "date": "2026-09-04",
     "endDate": "2026-09-06",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "monza",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "ita-fp1",
@@ -803,29 +792,22 @@
         "duration": "53 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Kimi Antonelli",
-    "fastestLap": "Kimi Antonelli",
-    "polePosition": "Pierre Gasly",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Monza.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "spain",
     "round": 14,
     "name": "Spanish Grand Prix",
-    "circuit": "Madrid Street Circuit",
+    "circuit": "Madring Circuit",
     "location": "Madrid",
     "country": "Spain",
     "date": "2026-09-11",
     "endDate": "2026-09-13",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "madrid",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "esp-fp1",
@@ -867,14 +849,8 @@
         "duration": "62 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Kimi Antonelli",
-    "fastestLap": "George Russell",
-    "polePosition": "Lando Norris",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Madrid.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "azerbaijan",
@@ -885,11 +861,10 @@
     "country": "Azerbaijan",
     "date": "2026-09-24",
     "endDate": "2026-09-26",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": true,
     "trackId": "baku",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "aze-fp1",
@@ -931,67 +906,79 @@
         "duration": "51 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "George Russell",
-    "fastestLap": "George Russell",
-    "polePosition": "George Russell",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Azerbaijan.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
-  },
-  {
-    "id": "bahrain-malaysia",
-    "round": 16,
-    "name": "Bahrain Grand Prix",
-    "circuit": "Sepang International Circuit",
-    "location": "Sepang",
-    "country": "Malaysia",
-    "date": "2026-10-02",
-    "endDate": "2026-10-04",
-    "status": "completed",
-    "isSprint": false,
-    "isSaturday": false,
-    "trackId": "sepang",
-    "winner": "Max Verstappen",
-    "fastestLap": "Max Verstappen",
-    "polePosition": "Max Verstappen",
-    "sessions": [],
-    "circuitSvg": "/circuits/Sepang.svg"
   },
   {
     "id": "singapore",
-    "round": 17,
+    "round": 16,
     "name": "Singapore Grand Prix",
     "circuit": "Marina Bay Street Circuit",
     "location": "Singapore",
     "country": "Singapore",
     "date": "2026-10-09",
     "endDate": "2026-10-11",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": true,
     "isSaturday": false,
     "trackId": "singapore",
-    "winner": "Max Verstappen",
-    "fastestLap": "Charles Leclerc",
-    "polePosition": "Max Verstappen",
-    "sessions": [],
+    "sessions": [
+      {
+        "id": "sin-fp1",
+        "type": "FP1",
+        "day": "Fri",
+        "time": "17:30",
+        "duration": "60 min",
+        "status": "upcoming"
+      },
+      {
+        "id": "sin-sq",
+        "type": "Sprint Qualifying",
+        "day": "Fri",
+        "time": "21:30",
+        "duration": "45 min",
+        "status": "upcoming"
+      },
+      {
+        "id": "sin-sprint",
+        "type": "Sprint",
+        "day": "Sat",
+        "time": "17:00",
+        "duration": "19 laps",
+        "status": "upcoming"
+      },
+      {
+        "id": "sin-qu",
+        "type": "Qualifying",
+        "day": "Sat",
+        "time": "21:00",
+        "duration": "60 min",
+        "status": "upcoming"
+      },
+      {
+        "id": "sin-race",
+        "type": "Race",
+        "day": "Sun",
+        "time": "20:00",
+        "duration": "61 laps",
+        "status": "upcoming"
+      }
+    ],
     "circuitSvg": "/circuits/Singapore.svg"
   },
   {
     "id": "united-states",
-    "round": 18,
+    "round": 17,
     "name": "United States Grand Prix",
     "circuit": "Circuit of the Americas",
     "location": "Austin",
     "country": "USA",
     "date": "2026-10-23",
     "endDate": "2026-10-25",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "cota",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "usa-fp1",
@@ -1033,29 +1020,22 @@
         "duration": "56 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Kimi Antonelli",
-    "fastestLap": "Charles Leclerc",
-    "polePosition": "Kimi Antonelli",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/COTA.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "mexico",
-    "round": 19,
+    "round": 18,
     "name": "Mexico City Grand Prix",
     "circuit": "Autodromo Hermanos Rodriguez",
     "location": "Mexico City",
     "country": "Mexico",
     "date": "2026-10-30",
     "endDate": "2026-11-01",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "mexico-city",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "mex-fp1",
@@ -1097,29 +1077,22 @@
         "duration": "71 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Max Verstappen",
-    "fastestLap": "Lewis Hamilton",
-    "polePosition": "Lewis Hamilton",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Mexico.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "brazil",
-    "round": 20,
-    "name": "São Paulo Grand Prix",
+    "round": 19,
+    "name": "Brazilian Grand Prix",
     "circuit": "Autodromo Jose Carlos Pace",
     "location": "São Paulo",
     "country": "Brazil",
     "date": "2026-11-06",
     "endDate": "2026-11-08",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "interlagos",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "bra-fp1",
@@ -1161,48 +1134,79 @@
         "duration": "71 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Lando Norris",
-    "fastestLap": "Kimi Antonelli",
-    "polePosition": "Lando Norris",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Brazil.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "las-vegas",
-    "round": 21,
+    "round": 20,
     "name": "Las Vegas Grand Prix",
     "circuit": "Las Vegas Strip Circuit",
     "location": "Las Vegas",
     "country": "USA",
     "date": "2026-11-19",
     "endDate": "2026-11-21",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": true,
     "trackId": "las-vegas",
-    "winner": "Max Verstappen",
-    "fastestLap": "Liam Lawson",
-    "polePosition": "Max Verstappen",
-    "sessions": [],
+    "sessions": [
+      {
+        "id": "lv-fp1",
+        "type": "FP1",
+        "day": "Wed",
+        "time": "18:30",
+        "duration": "60 min",
+        "status": "upcoming"
+      },
+      {
+        "id": "lv-fp2",
+        "type": "FP2",
+        "day": "Thu",
+        "time": "18:30",
+        "duration": "60 min",
+        "status": "upcoming"
+      },
+      {
+        "id": "lv-fp3",
+        "type": "FP3",
+        "day": "Fri",
+        "time": "18:30",
+        "duration": "60 min",
+        "status": "upcoming"
+      },
+      {
+        "id": "lv-qu",
+        "type": "Qualifying",
+        "day": "Fri",
+        "time": "22:00",
+        "duration": "60 min",
+        "status": "upcoming"
+      },
+      {
+        "id": "lv-race",
+        "type": "Race",
+        "day": "Sat",
+        "time": "22:00",
+        "duration": "50 laps",
+        "status": "upcoming"
+      }
+    ],
     "circuitSvg": "/circuits/Las-Vegas.svg"
   },
   {
     "id": "qatar",
-    "round": 22,
+    "round": 21,
     "name": "Qatar Grand Prix",
     "circuit": "Lusail International Circuit",
     "location": "Lusail",
     "country": "Qatar",
     "date": "2026-11-27",
     "endDate": "2026-11-29",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "losail",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "qat-fp1",
@@ -1244,29 +1248,22 @@
         "duration": "57 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Kimi Antonelli",
-    "fastestLap": "Kimi Antonelli",
-    "polePosition": "George Russell",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Qatar.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   },
   {
     "id": "abu-dhabi",
-    "round": 23,
+    "round": 22,
     "name": "Abu Dhabi Grand Prix",
     "circuit": "Yas Marina Circuit",
     "location": "Abu Dhabi",
     "country": "UAE",
     "date": "2026-12-04",
     "endDate": "2026-12-06",
-    "status": "completed",
+    "status": "upcoming",
     "isSprint": false,
     "isSaturday": false,
     "trackId": "yas-marina",
-<<<<<<< HEAD
     "sessions": [
       {
         "id": "uae-fp1",
@@ -1308,13 +1305,7 @@
         "duration": "58 laps",
         "status": "upcoming"
       }
-    ]
-=======
-    "winner": "Max Verstappen",
-    "fastestLap": "Max Verstappen",
-    "polePosition": "Isack Hadjar",
-    "sessions": [],
+    ],
     "circuitSvg": "/circuits/Abu-Dhabi.svg"
->>>>>>> 554b9fb (major update for the end of the 2026 season)
   }
 ]
