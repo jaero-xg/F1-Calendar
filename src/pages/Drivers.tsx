@@ -19,11 +19,7 @@ function ModeButton({
   return (
     <button
       onClick={onClick}
-      className={`px-3 sm:px-4 md:px-5 py-1.5 sm:py-2 border font-mono text-[11px] sm:text-xs uppercase tracking-wider transition-all rounded-sm ${
-        active
-          ? "border-f1-accent text-f1-accent bg-f1-accent/5"
-          : "border-f1-border/50 text-f1-muted hover:text-white hover:border-f1-border"
-      }`}
+      className={`px-3 sm:px-4 md:px-5 py-1.5 sm:py-2 border font-mono text-[11px] sm:text-xs uppercase tracking-wider transition-all rounded-lg ${active ? "border-f1-accent text-f1-accent bg-f1-accent/5" : "border-f1-border/50 text-f1-muted hover:text-f1-text hover:border-f1-border"}`}
     >
       {children}
     </button>
@@ -50,7 +46,7 @@ export default function Drivers() {
 
   return (
     <div className="py-4 sm:py-6 md:py-8 lg:py-10 border-b border-f1-border">
-      <div className="px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12">
+      <div className="page-container">
         {/* Page Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -64,7 +60,7 @@ export default function Drivers() {
                 Drivers
               </span>
             </div>
-            <h1 className="font-display text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold uppercase text-white leading-tight">
+            <h1 className="font-display text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold uppercase text-f1-text leading-tight">
               All Drivers
             </h1>
           </div>

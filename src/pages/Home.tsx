@@ -56,18 +56,26 @@ function SectionHeader({
 /* ═══════════════════════════════════════════════════════════════
    TICKER
    ═══════════════════════════════════════════════════════════════ */
+
 function Ticker() {
   const text =
-    "ANTONELLI LEADS HAMILTON BY 41 PTS · BARCELONA GP RESULTS: 1. HAMILTON 2. RUSSELL 3. NORRIS · ROUND 08 · AUSTRIA · 27 JUNE · ";
+    "ABU DHABI GP: 1. VERSTAPPEN 2. PIASTRI 3. ANTONELLI · " +
+    "2026 DRIVERS' CHAMPIONSHIP: " +
+    "1. ANTONELLI 2. VERSTAPPEN 3. RUSSELL 4. NORRIS 5. HAMILTON 6. LECLERC 7. PIASTRI 8. HADJAR 9. LAWSON 10. GASLY 11. LINDBLAD 12. COLAPINTO 13. BEARMAN 14. BORTOLETO 15. HULKENBERG 16. SAINZ 17. OCON 18. ALONSO 19. ALBON 20. TSUNODA 21. HIRAKAWA 22. STROLL 23. BOTTAS 24. PEREZ 25. CAMARA · " +
+    "2026 CONSTRUCTORS' CHAMPIONSHIP: " +
+    "1. MERCEDES 2. FERRARI 3. RED BULL 4. MCLAREN 5. RACING BULLS 6. ALPINE 7. HAAS 8. AUDI 9. WILLIAMS 10. ASTON MARTIN 11. CADILLAC · ";
 
   return (
-    <div className="bg-f1-accent h-7 sm:h-8 flex items-center overflow-hidden">
-      <div className="font-display font-extrabold text-[11px] sm:text-[13px] uppercase tracking-[0.1em] bg-[#c00000] text-white px-3 sm:px-4 h-full flex items-center flex-shrink-0 mr-3 sm:mr-4">
-        Latest
+    <div className="bg-f1-accent h-7 sm:h-8 flex items-center overflow-hidden relative">
+      <div className="relative z-10 font-display font-extrabold text-[10px] sm:text-xs uppercase tracking-widest text-white px-3 sm:px-4 h-full flex items-center shrink-0 border-r border-white/20">
+        Final Standings
       </div>
-      <div className="font-mono text-[10px] sm:text-[11px] text-white tracking-[0.06em] whitespace-nowrap ticker-animate">
-        {text}
-        {text}
+
+      <div className="flex-1 min-w-0 overflow-hidden">
+        <div className="font-mono text-[10px] sm:text-[11px] text-white tracking-[0.06em] whitespace-nowrap ticker-animate w-max">
+          {text}
+          {text}
+        </div>
       </div>
     </div>
   );
@@ -75,7 +83,8 @@ function Ticker() {
 
 /* ═══════════════════════════════════════════════════════════════
    SECTION WRAPPER
-   Reduced padding on mobile, scales up gracefully
+   Adds responsive horizontal gutters so section content stays
+   comfortably separated from the viewport edges.
    ═══════════════════════════════════════════════════════════════ */
 function Section({
   children,
@@ -88,7 +97,7 @@ function Section({
     <section
       className={`py-4 sm:py-6 md:py-8 lg:py-10 border-b border-f1-border ${className}`}
     >
-      <div className="px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12">{children}</div>
+      <div className="page-container px-4 sm:px-6 lg:px-8">{children}</div>
     </section>
   );
 }
@@ -100,7 +109,7 @@ function ViewAllLink({ to, label }: { to: string; label: string }) {
   return (
     <Link
       to={to}
-      className="text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.08em] text-f1-muted hover:text-white transition-colors flex items-center gap-1 shrink-0"
+      className="text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.08em] text-f1-muted hover:text-f1-text transition-colors flex items-center gap-1 shrink-0"
     >
       {label} <span className="text-f1-accent">→</span>
     </Link>
@@ -121,7 +130,7 @@ function PrimaryButtonLink({
     <motion.div className="mt-1 flex items-center gap-1">
       <Link
         to={to}
-        className="bg-f1-accent text-white text-[11px] sm:text-[12px] font-semibold uppercase tracking-[0.1em] px-4 sm:px-6 py-2 sm:py-2.5 hover:bg-f1-accentHover transition-colors"
+        className="bg-f1-accent text-white text-[11px] sm:text-[12px] font-semibold uppercase tracking-[0.1em] px-4 sm:px-6 py-2 sm:py-2.5 hover:bg-f1-accentHover transition-colors rounded-lg"
       >
         {children}
       </Link>
@@ -160,7 +169,7 @@ export default function Home() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center px-4">
         <div className="font-mono text-sm text-f1-muted animate-pulse">
           Loading drivers...
         </div>
@@ -170,8 +179,8 @@ export default function Home() {
 
   if (error || !data) {
     return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="font-mono text-sm text-red-400">
+      <div className="min-h-screen flex items-center justify-center px-4">
+        <div className="font-mono text-sm text-red-600">
           Failed loading data
         </div>
       </div>
@@ -208,7 +217,7 @@ export default function Home() {
       </Section>
 
       {/* ── Coming Up ── */}
-      <Section className="bg-[#0d0d0d]">
+      <Section className="bg-f1-surface/50">
         <SectionHeader
           eyebrow="Schedule"
           title="Coming Up"
@@ -240,7 +249,7 @@ export default function Home() {
       </Section>
 
       {/* ── Track Guide ── */}
-      <Section className="bg-[#0d0d0d]">
+      <Section className="bg-f1-surface/50">
         <SectionHeader
           eyebrow="Circuits"
           title="Track Guide"

@@ -26,7 +26,7 @@ function StatBlock({
       <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-f1-muted mb-1.5 block">
         {label}
       </span>
-      <p className="font-display text-[32px] md:text-[42px] font-extrabold leading-none tracking-tight text-white">
+      <p className="font-display text-[32px] md:text-[42px] font-extrabold leading-none tracking-tight text-f1-text">
         {value}
       </p>
       <p className="text-[11px] text-f1-muted mt-1 truncate">{subtext}</p>
@@ -43,7 +43,7 @@ export default function Hero() {
   if (loading) {
     return (
       <section className="bg-f1-black border-b border-f1-border">
-        <div className="px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12">
+        <div className="page-container">
           <div className="min-h-[340px] flex items-center justify-center">
             <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-f1-muted animate-pulse">
               Loading...
@@ -72,7 +72,7 @@ export default function Hero() {
 
   return (
     <section className="bg-f1-black border-b border-f1-border">
-      <div className="px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12">
+      <div className="page-container">
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] min-h-[340px]">
           {/* Left column */}
           <div className="py-6 md:py-12 pr-0 lg:pr-10 lg:border-r border-f1-border flex flex-col justify-end">
@@ -99,13 +99,13 @@ export default function Hero() {
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3">
                 <Link
                   to="/calendar"
-                  className="bg-f1-accent text-white text-[12px] font-semibold uppercase tracking-[0.1em] px-6 py-2.5 hover:bg-f1-accentHover transition-colors text-center w-full sm:w-auto"
+                  className="bg-f1-accent text-white text-[12px] font-semibold uppercase tracking-[0.1em] px-6 py-2.5 hover:bg-f1-accentHover transition-colors text-center w-full sm:w-auto rounded-lg"
                 >
                   Race Calendar
                 </Link>
                 <Link
                   to="/drivers"
-                  className="text-f1-text text-[12px] font-semibold uppercase tracking-[0.1em] px-6 py-2.5 border border-f1-border hover:border-f1-muted transition-colors text-center w-full sm:w-auto"
+                  className="text-f1-text text-[12px] font-semibold uppercase tracking-[0.1em] px-6 py-2.5 border border-f1-border hover:border-f1-muted transition-colors text-center w-full sm:w-auto rounded-lg"
                 >
                   Driver Standings
                 </Link>
@@ -143,7 +143,7 @@ export default function Hero() {
               </span>
               {nextRace ? (
                 <>
-                  <p className="font-display text-[32px] md:text-[42px] font-extrabold leading-none tracking-tight text-white">
+                  <p className="font-display text-[32px] md:text-[42px] font-extrabold leading-none tracking-tight text-f1-text">
                     {nextRace.location?.slice(0, 3).toUpperCase() || "—"}
                   </p>
                   <p className="text-[11px] text-f1-muted mt-1">
@@ -151,7 +151,7 @@ export default function Hero() {
                   </p>
                 </>
               ) : (
-                <p className="font-display text-[32px] md:text-[42px] font-extrabold text-white">
+                <p className="font-display text-[32px] md:text-[42px] font-extrabold text-f1-text">
                   —
                 </p>
               )}

@@ -1,9 +1,3 @@
-// scripts/fetchF1Data.ts
-// Run with: npx tsx scripts/fetchF1Data.ts
-//
-// This script fetches REAL career stats from Jolpica (Ergast) for each driver,
-// then combines them with your fictional 2026 season data from driversMeta.ts
-// and races.ts to generate public/data/drivers.json and public/data/races.json
 import { tracks } from "../src/data/tracks";
 import { writeFileSync, mkdirSync } from "fs";
 import { driversMeta } from "../src/data/drivers";
@@ -13,7 +7,6 @@ import type { Driver, SeasonStat, Race } from "../src/types";
 const SEASON = 2026;
 const JOLPICA = "https://api.jolpi.ca/ergast/f1";
 
-// Rate limiting: Jolpica allows ~2000 req/hour, but let's be nice
 const DELAY_MS = 200;
 
 async function sleep(ms: number) {
@@ -36,7 +29,6 @@ async function jolpica<T = any>(path: string): Promise<T | null> {
   }
 }
 
-// ─── STEP 1: Fetch real career stats from Jolpica ────────────────────────────
 
 interface JolpicaResult {
   number: string;
@@ -62,43 +54,36 @@ async function fetchDriverCareerStats(ergastId: string): Promise<{
 }> {
   console.log(`  Fetching career stats for ${ergastId}...`);
 
-  // Fetch all results for this driver
+
   const resultsData = await jolpica<any>(`drivers/${ergastId}/results.json?limit=1000`);
   const results: JolpicaResult[] = resultsData?.RaceTable?.Races?.flatMap(
     (r: any) => r.Results.filter((res: any) => res.Driver.driverId === ergastId)
   ) || [];
 
-  // Fetch qualifying for poles
   const qualiData = await jolpica<any>(`drivers/${ergastId}/qualifying.json?limit=1000`);
   const qualiResults = qualiData?.RaceTable?.Races?.flatMap(
     (r: any) => r.QualifyingResults?.filter((q: any) => q.Driver.driverId === ergastId && q.position === "1") || []
   ) || [];
 
-  // Count stats
   const wins = results.filter((r) => Number(r.position) === 1).length;
   const podiums = results.filter((r) => Number(r.position) <= 3 && r.status === "Finished").length;
   const poles = qualiResults.length;
   const fastestLaps = results.filter((r) => r.FastestLap?.rank === "1").length;
   const starts = results.length;
 
-  // Championships are harder — we'd need to check standings per year
-  // For now, use the hardcoded value from driversMeta as fallback
   const meta = driversMeta.find((d) => d.ergastId === ergastId);
   const championships = meta?.careerBefore.championships ?? 0;
 
   return { wins, podiums, poles, fastestLaps, championships, starts };
 }
 
-// ─── STEP 2: Build fictional 2026 season data ────────────────────────────────
-
 interface FictionalRaceResult {
-  position: number | null;  // null = DNS/DNF not classified, 99 = DSQ
+  position: number | null;  
   points: number | null;
   pole: boolean;
   fastestLap: boolean;
 }
 
-// Fictional 2026 season results (races 1-7 completed as of your data)
 const fictional2026Results: Record<string, Record<string, FictionalRaceResult>> = {
   // Round 1: Australia
   australia: {

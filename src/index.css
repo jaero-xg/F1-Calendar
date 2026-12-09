@@ -1,3 +1,6 @@
+/* Google fonts must come before everything else */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -5,35 +8,49 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    /* Extend background into iPhone safe area */
     min-height: 100vh;
-    background-color: #0a0a0a; /* or your f1-black color */
+    background-color: #f9fafb;
   }
-  
+
   body {
-    @apply bg-f1-black text-f1-text font-body antialiased;
+    @apply text-f1-text antialiased;
+    background-color: #f9fafb;
+    font-family: "Inter", system-ui, sans-serif;
     overflow-x: hidden;
-    /* Fill the safe area on iPhone */
     min-height: 100vh;
   }
+
+  /* leave room for the fixed mobile bottom nav (56px + safe area) */
+  @media (max-width: 767px) {
+    body {
+      padding-bottom: calc(56px + env(safe-area-inset-bottom));
+    }
+  }
+
   ::selection {
-    @apply bg-f1-accent/30 text-white;
+    @apply bg-f1-accent/20 text-f1-text;
   }
   ::-webkit-scrollbar {
-    width: 6px;
+    width: 8px;
   }
   ::-webkit-scrollbar-track {
-    @apply bg-f1-black;
+    background: #f9fafb;
   }
   ::-webkit-scrollbar-thumb {
-    @apply bg-f1-border rounded-full;
+    background: #d1d5db;
+    border-radius: 9999px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    @apply bg-f1-muted;
+    background: #9ca3af;
   }
 }
 
 @layer components {
+  /* narrower, centered content width */
+  .page-container {
+    @apply mx-auto w-full max-w-[1152px] px-4 sm:px-6 lg:px-8;
+  }
+
   .glass {
     @apply bg-f1-card border border-f1-border;
   }
@@ -43,54 +60,52 @@
   .wrap {
     @apply max-w-[1100px] mx-auto;
   }
-  /* Eyebrow bar pattern from reference */
+
+  /* Eyebrow bar pattern */
   .eyebrow {
     @apply flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em];
   }
   .eyebrow-bar {
     @apply w-5 h-0.5 bg-f1-accent flex-shrink-0;
   }
-  /* Section title pattern */
+
+  /* Section title (was text-white, invisible on light) */
   .section-title {
-    @apply font-display text-3xl font-extrabold uppercase tracking-wide text-white leading-none;
+    @apply font-display text-3xl font-extrabold uppercase tracking-wide text-f1-text leading-none;
   }
+
   /* Card grid with 1px gaps */
   .card-grid {
     @apply grid gap-px bg-f1-border;
-      
-  }.safe-area-top {
+  }
+
+  .safe-area-top {
     padding-top: env(safe-area-inset-top);
   }
 
   /* Ticker animation */
   @keyframes ticker {
-    0% {
-      transform: translateX(0);
-    }
-    100% {
-      transform: translateX(-50%);
-    }
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
   }
   .ticker-animate {
     animation: ticker 18s linear infinite;
   }
+
   /* Live dot blink */
   @keyframes blink {
-    0%,
-    100% {
-      opacity: 1;
-    }
-    50% {
-      opacity: 0.2;
-    }
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.2; }
   }
   .live-dot {
     animation: blink 1.2s ease-in-out infinite;
   }
 }
+
 @font-face {
   font-family: "Gibed";
-  src: url("/fonts/Formula1-Bold_web_0.ttf") format("opentype");
+  src: url("/fonts/Formula1-Bold_web_0.ttf") format("truetype");
   font-weight: 400 900;
   font-style: normal;
+  font-display: swap;
 }

@@ -1,3 +1,4 @@
+
 [
   {
     "id": "antonelli",
@@ -10,9 +11,10 @@
     "country": "Italy",
     "countryCode": "IT",
     "image": "/drivers/Kimi_Antonelli.png",
-    "bio": "...",
+    "bio": "Kimi Antonelli became the 2026 Formula 1 World Champion with Mercedes, securing his first Drivers' Championship at just 20 years old. He dominated the season with 10 Grand Prix victories, 18 podiums, and 442 championship points.",
     "season": {
       "year": 2026,
+<<<<<<< HEAD
       "points": 143,
       "wins": 5,
       "podiums": 6,
@@ -1113,6 +1115,56 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "position": 1,
+      "points": 442,
+      "grandPrixPoints": 411,
+      "sprintPoints": 31,
+      "wins": 10,
+      "podiums": 18,
+      "poles": 7,
+      "fastestLaps": 9,
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 1,
+      "sprintPodiums": 2,
+      "dnfs": 1,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 10,
+      "podiums": 21,
+      "poles": 7,
+      "fastestLaps": 12,
+      "championships": 1,
+      "starts": 47,
+      "points": 592
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 1, "points": 25, "pole": true, "fastestLap": true },
+      { "race": "Japan", "position": 1, "points": 25, "pole": true, "fastestLap": true },
+      { "race": "Miami", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "Canada", "position": 1, "points": 25, "pole": false, "fastestLap": true },
+      { "race": "Monaco", "position": 1, "points": 25, "pole": true, "fastestLap": true },
+      { "race": "Barcelona", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 3, "points": 15, "pole": false, "fastestLap": true },
+      { "race": "Great Britain", "position": 15, "points": 0, "pole": true, "fastestLap": true },
+      { "race": "Belgium", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "Hungary", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 1, "points": 25, "pole": false, "fastestLap": true },
+      { "race": "Spain", "position": 1, "points": 25, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "Mexico City", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 5, "points": 10, "pole": false, "fastestLap": true },
+      { "race": "Las Vegas", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 1, "points": 25, "pole": false, "fastestLap": true },
+      { "race": "Abu Dhabi", "position": 3, "points": 15, "pole": false, "fastestLap": false }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
@@ -1126,9 +1178,10 @@
     "country": "Netherlands",
     "countryCode": "NL",
     "image": "/drivers/Max-Verstappen.png",
-    "bio": "The four-time World Champion has had a torrid start to 2026. A failure to score in Australia and a first-lap retirement in Monaco have left Verstappen 113 points off the lead, with Red Bull still searching for answers about their car's performance.",
+    "bio": "Max Verstappen finished runner-up in the 2026 Formula 1 World Championship with Red Bull Racing. He collected five Grand Prix victories and 14 podiums, finishing the season with 341 points after a strong late-season run.",
     "season": {
       "year": 2026,
+<<<<<<< HEAD
       "points": 0,
       "wins": 0,
       "podiums": 0,
@@ -1299,6 +1352,376 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "position": 2,
+      "points": 341,
+      "grandPrixPoints": 321,
+      "sprintPoints": 20,
+      "wins": 5,
+      "podiums": 14,
+      "poles": 3,
+      "fastestLaps": 3,
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 1,
+      "sprintPodiums": 1,
+      "dnfs": 4,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 76,
+      "podiums": 141,
+      "poles": 51,
+      "fastestLaps": 39,
+      "championships": 4,
+      "starts": 256,
+      "points": 3785.5
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 6, "points": 8, "pole": false, "fastestLap": true },
+      { "race": "China", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 1, "points": 25, "pole": true, "fastestLap": true },
+      { "race": "Singapore", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "United States", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": 1, "points": 25, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "Qatar", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 1, "points": 25, "pole": false, "fastestLap": true }
+    ]
+  },
+  {
+    "id": "russell",
+    "number": 63,
+    "firstName": "George",
+    "lastName": "Russell",
+    "team": "Mercedes",
+    "teamId": "mercedes",
+    "teamColor": "#27F4D2",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "image": "/drivers/george-russell.png",
+    "bio": "George Russell secured third place in the 2026 Drivers' Championship with Mercedes, scoring 294 points. He claimed three Grand Prix victories, nine podiums, and six pole positions while also winning three Sprint races.",
+    "season": {
+      "year": 2026,
+      "position": 3,
+      "points": 294,
+      "grandPrixPoints": 260,
+      "sprintPoints": 34,
+      "wins": 3,
+      "podiums": 9,
+      "poles": 6,
+      "fastestLaps": 2,
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 3,
+      "sprintPodiums": 3,
+      "dnfs": 3,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 8,
+      "podiums": 33,
+      "poles": 14,
+      "fastestLaps": 13,
+      "championships": 0,
+      "starts": 175,
+      "points": 1327
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "China", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": null, "points": 0, "pole": true, "fastestLap": false },
+      { "race": "Monaco", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 2, "points": 18, "pole": true, "fastestLap": false },
+      { "race": "Austria", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "Great Britain", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 5, "points": 10, "pole": false, "fastestLap": true },
+      { "race": "Azerbaijan", "position": 1, "points": 25, "pole": true, "fastestLap": true },
+      { "race": "Bahrain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 2, "points": 18, "pole": true, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 4, "points": 12, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "norris",
+    "number": 1,
+    "firstName": "Lando",
+    "lastName": "Norris",
+    "team": "McLaren",
+    "teamId": "mclaren",
+    "teamColor": "#FF8000",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "image": "/drivers/Lando-Norris.png",
+    "bio": "Lando Norris finished fourth in the 2026 Drivers' Championship with McLaren, narrowly missing third place by 10 points. He earned three Grand Prix victories, seven podiums, four pole positions, and 33 Sprint points.",
+    "season": {
+      "year": 2026,
+      "position": 4,
+      "points": 284,
+      "grandPrixPoints": 251,
+      "sprintPoints": 33,
+      "wins": 3,
+      "podiums": 7,
+      "poles": 4,
+      "fastestLaps": 2,
+      "starts": 22,
+      "sprintStarts": 6,
+      "sprintWins": 1,
+      "sprintPodiums": 4,
+      "dnfs": 3,
+      "dns": 1
+    },
+    "allTime": {
+      "wins": 14,
+      "podiums": 51,
+      "poles": 20,
+      "fastestLaps": 19,
+      "championships": 1,
+      "starts": 174,
+      "points": 1714
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "China", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 2, "points": 18, "pole": false, "fastestLap": true },
+      { "race": "Canada", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 7, "points": 6, "pole": false, "fastestLap": true },
+      { "race": "Hungary", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "Netherlands", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "Italy", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 3, "points": 15, "pole": true, "fastestLap": false },
+      { "race": "Azerbaijan", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 1, "points": 25, "pole": true, "fastestLap": false },
+      { "race": "Las Vegas", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 5, "points": 10, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "hamilton",
+    "number": 44,
+    "firstName": "Lewis",
+    "lastName": "Hamilton",
+    "team": "Ferrari",
+    "teamId": "ferrari",
+    "teamColor": "#E80020",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "image": "/drivers/Lewis-Hamilton.png",
+    "bio": "Lewis Hamilton completed his second season with Ferrari in 2026, finishing fifth in the Drivers' Championship with 283 points. He claimed one Grand Prix victory at Barcelona, seven podiums, and one pole position.",
+    "season": {
+      "year": 2026,
+      "position": 5,
+      "points": 283,
+      "grandPrixPoints": 256,
+      "sprintPoints": 27,
+      "wins": 1,
+      "podiums": 7,
+      "poles": 1,
+      "fastestLaps": 2,
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 3,
+      "dnfs": 1,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 106,
+      "podiums": 209,
+      "poles": 105,
+      "fastestLaps": 72,
+      "championships": 7,
+      "starts": 403,
+      "points": 5301.5
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 1, "points": 25, "pole": false, "fastestLap": true },
+      { "race": "Austria", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": 2, "points": 18, "pole": true, "fastestLap": true },
+      { "race": "Brazil", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 6, "points": 8, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "leclerc",
+    "number": 16,
+    "firstName": "Charles",
+    "lastName": "Leclerc",
+    "team": "Ferrari",
+    "teamId": "ferrari",
+    "teamColor": "#E80020",
+    "country": "Monaco",
+    "countryCode": "MC",
+    "image": "/drivers/Charles-Leclerc.png",
+    "bio": "Charles Leclerc finished sixth in the 2026 Drivers' Championship with Ferrari, scoring 262 points. He secured one Grand Prix victory and six podiums, while adding 34 points through the Sprint events.",
+    "season": {
+      "year": 2026,
+      "position": 6,
+      "points": 262,
+      "grandPrixPoints": 228,
+      "sprintPoints": 34,
+      "wins": 1,
+      "podiums": 6,
+      "poles": 0,
+      "fastestLaps": 4,
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 4,
+      "dnfs": 3,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 9,
+      "podiums": 56,
+      "poles": 27,
+      "fastestLaps": 15,
+      "championships": 0,
+      "starts": 194,
+      "points": 1934
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 1, "points": 25, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 4, "points": 12, "pole": false, "fastestLap": true },
+      { "race": "Netherlands", "position": 5, "points": 10, "pole": false, "fastestLap": true },
+      { "race": "Italy", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 2, "points": 18, "pole": false, "fastestLap": true },
+      { "race": "United States", "position": 2, "points": 18, "pole": false, "fastestLap": true },
+      { "race": "Mexico City", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 7, "points": 6, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "piastri",
+    "number": 81,
+    "firstName": "Oscar",
+    "lastName": "Piastri",
+    "team": "McLaren",
+    "teamId": "mclaren",
+    "teamColor": "#FF8000",
+    "country": "Australia",
+    "countryCode": "AU",
+    "image": "/drivers/oscar-piastri.png",
+    "bio": "Oscar Piastri continued to establish himself as a front-running driver with McLaren, finishing seventh in the 2026 Drivers' Championship.",
+    "season": {
+      "year": 2026,
+      "position": 7,
+      "points": 200,
+      "grandPrixPoints": 179,
+      "sprintPoints": 21,
+      "wins": 0,
+      "podiums": 5,
+      "poles": 0,
+      "fastestLaps": 0,
+      "starts": 21,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 1,
+      "dnfs": 1,
+      "dns": 2
+    },
+    "allTime": {
+      "wins": 9,
+      "podiums": 31,
+      "poles": 6,
+      "fastestLaps": 9,
+      "championships": 0,
+      "starts": 89,
+      "points": 999
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 2, "points": 18, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 4, "points": 12, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Mexico", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 2, "points": 18, "pole": false, "fastestLap": false }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
@@ -1312,14 +1735,25 @@
     "country": "France",
     "countryCode": "FR",
     "image": "/drivers/Isack-Hadjar.png",
+<<<<<<< HEAD
     "bio": "Isack Hadjar has been quietly building his points tally at Red Bull Racing. The French rookie claimed his first F1 podium at Monaco — one of the most prestigious circuits in the world — demonstrating the composure of a seasoned veteran.",
     "season": {
       "year": 2026,
       "points": 17,
+=======
+    "bio": "Isack Hadjar made an impressive step with Red Bull Racing in 2026, earning three Grand Prix podiums and his first Formula 1 pole position.",
+    "season": {
+      "year": 2026,
+      "position": 8,
+      "points": 130,
+      "grandPrixPoints": 130,
+      "sprintPoints": 0,
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
       "wins": 0,
-      "podiums": 0,
-      "poles": 0,
+      "podiums": 3,
+      "poles": 1,
       "fastestLaps": 0,
+<<<<<<< HEAD
       "starts": 4
     },
     "allTime": {
@@ -1485,6 +1919,48 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "starts": 20,
+      "sprintStarts": 5,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 2,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 0,
+      "podiums": 4,
+      "poles": 1,
+      "fastestLaps": 0,
+      "championships": 0,
+      "starts": 43,
+      "points": 181
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Italy", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Spain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Azerbaijan", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Mexico", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 3, "points": 15, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 8, "points": 4, "pole": true, "fastestLap": false }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
@@ -1493,27 +1969,45 @@
     "firstName": "Liam",
     "lastName": "Lawson",
     "team": "Racing Bulls",
-    "teamId": "rb",
+    "teamId": "racing-bulls",
     "teamColor": "#6692FF",
     "country": "New Zealand",
     "countryCode": "NZ",
     "image": "/drivers/Liam-Lawson.png",
-    "bio": "Liam Lawson has been one of the quiet achievers of the 2026 season. The New Zealander equalled the best result of his career with fifth in Monaco, and his consistency has Racing Bulls eyeing a strong mid-table constructors' position.",
+    "bio": "Liam Lawson delivered his strongest Formula 1 season to date, scoring points for both Racing Bulls and Red Bull Racing during the 2026 campaign.",
     "season": {
       "year": 2026,
+<<<<<<< HEAD
       "points": 16,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
       "fastestLaps": 0,
       "starts": 4
+=======
+      "position": 9,
+      "points": 91,
+      "grandPrixPoints": 84,
+      "sprintPoints": 7,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 1,
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 1,
+      "dns": 0
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     },
     "allTime": {
       "wins": 0,
       "podiums": 0,
       "poles": 0,
-      "fastestLaps": 0,
+      "fastestLaps": 1,
       "championships": 0,
+<<<<<<< HEAD
       "starts": 32
     },
     "seasonStats": [
@@ -1671,6 +2165,35 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "starts": 58,
+      "points": 135
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Mexico", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 14, "points": 0, "pole": false, "fastestLap": true },
+      { "race": "Qatar", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 13, "points": 0, "pole": false, "fastestLap": false }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
@@ -1684,14 +2207,22 @@
     "country": "France",
     "countryCode": "FR",
     "image": "/drivers/Pierre-Gasly.png",
-    "bio": "Pierre Gasly leads Alpine's efforts and sits joint ninth in the standings after Monaco, where he was classified seventh after penalties. The Frenchman is a crucial figure in the team's rebuilding project.",
+    "bio": "Pierre Gasly continued to lead Alpine's efforts in 2026, scoring 54 championship points and securing a Grand Prix pole position.",
     "season": {
       "year": 2026,
+<<<<<<< HEAD
       "points": 35,
+=======
+      "position": 10,
+      "points": 54,
+      "grandPrixPoints": 52,
+      "sprintPoints": 2,
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
       "wins": 0,
-      "podiums": 1,
-      "poles": 0,
+      "podiums": 0,
+      "poles": 1,
       "fastestLaps": 0,
+<<<<<<< HEAD
       "starts": 4
     },
     "allTime": {
@@ -1857,28 +2388,86 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 2,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 1,
+      "podiums": 5,
+      "poles": 1,
+      "fastestLaps": 3,
+      "championships": 0,
+      "starts": 200,
+      "points": 512
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 7, "points": 6, "pole": true, "fastestLap": false },
+      { "race": "Spain", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Mexico", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 9, "points": 2, "pole": false, "fastestLap": false }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
-    "id": "bearman",
-    "number": 87,
-    "firstName": "Oliver",
-    "lastName": "Bearman",
-    "team": "Haas F1 Team",
-    "teamId": "haas",
-    "teamColor": "#B6BABD",
+    "id": "lindblad",
+    "number": 41,
+    "firstName": "Arvid",
+    "lastName": "Lindblad",
+    "team": "Racing Bulls",
+    "teamId": "racing-bulls",
+    "teamColor": "#6692FF",
     "country": "United Kingdom",
     "countryCode": "GB",
-    "image": "/drivers/Oliver-Bearman.png",
-    "bio": "Oliver Bearman has made a solid impression in his first full F1 season with Haas, impressing on his debut in Australia with seventh. The young Briton retired in Monaco but has shown consistent pace throughout the opening rounds.",
+    "image": "/drivers/Arvid-Lindblad.png",
+    "bio": "Arvid Lindblad made his Formula 1 debut in 2026 as the sole rookie on the grid, finishing eleventh in the Drivers' Championship.",
     "season": {
       "year": 2026,
+<<<<<<< HEAD
       "points": 0,
+=======
+      "position": 11,
+      "points": 38,
+      "grandPrixPoints": 37,
+      "sprintPoints": 1,
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
       "wins": 0,
       "podiums": 0,
       "poles": 0,
       "fastestLaps": 0,
+<<<<<<< HEAD
       "starts": 0
+=======
+      "starts": 22,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 4,
+      "dns": 1
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     },
     "allTime": {
       "wins": 0,
@@ -1886,6 +2475,7 @@
       "poles": 0,
       "fastestLaps": 0,
       "championships": 0,
+<<<<<<< HEAD
       "starts": 24
     },
     "seasonStats": [
@@ -2043,6 +2633,35 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "starts": 22,
+      "points": 38
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": null, "points": 0, "pole": false, "fastestLap": false }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
@@ -2056,15 +2675,31 @@
     "country": "Argentina",
     "countryCode": "AR",
     "image": "/drivers/Colapinto.png",
-    "bio": "Franco Colapinto joined Alpine for 2026 after impressing at Williams late in 2024. The Argentine continues to develop, scoring points in Monaco on a weekend where many frontrunners faltered.",
+    "bio": "Franco Colapinto secured twelfth place in the 2026 championship, scoring points across several rounds with Alpine.",
     "season": {
       "year": 2026,
+<<<<<<< HEAD
       "points": 6,
+=======
+      "position": 12,
+      "points": 35,
+      "grandPrixPoints": 35,
+      "sprintPoints": 0,
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
       "wins": 0,
       "podiums": 0,
       "poles": 0,
       "fastestLaps": 0,
+<<<<<<< HEAD
       "starts": 4
+=======
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 3,
+      "dns": 0
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     },
     "allTime": {
       "wins": 0,
@@ -2072,6 +2707,7 @@
       "poles": 0,
       "fastestLaps": 0,
       "championships": 0,
+<<<<<<< HEAD
       "starts": 28
     },
     "seasonStats": [
@@ -2794,28 +3430,81 @@
     "number": 31,
     "firstName": "Esteban",
     "lastName": "Ocon",
+=======
+      "starts": 49,
+      "points": 40
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 6, "points": 8, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 11, "points": 0, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "bearman",
+    "number": 87,
+    "firstName": "Oliver",
+    "lastName": "Bearman",
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     "team": "Haas F1 Team",
     "teamId": "haas",
     "teamColor": "#B6BABD",
-    "country": "France",
-    "countryCode": "FR",
-    "image": "/drivers/Ocon.png",
-    "bio": "Esteban Ocon joined Haas for 2026 and has been scoring occasionally in the midfield. Ninth in Monaco is his best result of the season so far.",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "image": "/drivers/Oliver-Bearman.png",
+    "bio": "Oliver Bearman is a British Formula 1 driver racing for Haas. Known for his determination and adaptability, he continues to develop as one of the sport's promising young talents.",
     "season": {
       "year": 2026,
+<<<<<<< HEAD
       "points": 5,
+=======
+      "position": 13,
+      "points": 24,
+      "grandPrixPoints": 20,
+      "sprintPoints": 4,
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
       "wins": 0,
       "podiums": 0,
       "poles": 0,
       "fastestLaps": 0,
+<<<<<<< HEAD
       "starts": 3
+=======
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 6,
+      "dns": 0
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     },
     "allTime": {
-      "wins": 1,
-      "podiums": 3,
+      "wins": 0,
+      "podiums": 0,
       "poles": 0,
       "fastestLaps": 1,
       "championships": 0,
+<<<<<<< HEAD
       "starts": 171
     },
     "seasonStats": [
@@ -2973,6 +3662,35 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "starts": 50,
+      "points": 72
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 7, "points": 6, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 5, "points": 10, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 10, "points": 1, "pole": false, "fastestLap": false }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
@@ -2986,15 +3704,34 @@
     "country": "Brazil",
     "countryCode": "BR",
     "image": "/drivers/Gabriel-Bortoleto.png",
+<<<<<<< HEAD
     "bio": "The reigning Formula 2 champion Gabriel Bortoleto has made an encouraging start to his F1 career with Audi (formerly Sauber). Eleventh in Monaco — scored after a pit lane start following a pre-race mechanical issue — is a testament to his fighting spirit.",
     "season": {
       "year": 2026,
       "points": 0,
+=======
+    "bio": "Gabriel Bortoleto is a Brazilian Formula 1 driver competing for Audi. The former Formula 2 champion continues to build his career in Formula 1 with a focus on consistency and development.",
+    "season": {
+      "year": 2026,
+      "position": 14,
+      "points": 15,
+      "grandPrixPoints": 15,
+      "sprintPoints": 0,
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
       "wins": 0,
       "podiums": 0,
       "poles": 0,
       "fastestLaps": 0,
+<<<<<<< HEAD
       "starts": 3
+=======
+      "starts": 22,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 2,
+      "dns": 1
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     },
     "allTime": {
       "wins": 0,
@@ -3002,6 +3739,7 @@
       "poles": 0,
       "fastestLaps": 0,
       "championships": 0,
+<<<<<<< HEAD
       "starts": 9
     },
     "seasonStats": [
@@ -3159,6 +3897,227 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "starts": 46,
+      "points": 34
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "China", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": null, "points": 0, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "hulkenberg",
+    "number": 27,
+    "firstName": "Nico",
+    "lastName": "Hulkenberg",
+    "team": "Audi",
+    "teamId": "audi",
+    "teamColor": "#52E252",
+    "country": "Germany",
+    "countryCode": "DE",
+    "image": "/drivers/Nico-Hulkenberg-F1-2026.webp",
+    "bio": "Nico Hulkenberg is a German Formula 1 driver racing for Audi. An experienced competitor, he brings extensive technical knowledge and race experience to the team's development.",
+    "season": {
+      "year": 2026,
+      "position": 15,
+      "points": 14,
+      "grandPrixPoints": 12,
+      "sprintPoints": 2,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "starts": 22,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 3,
+      "dns": 1
+    },
+    "allTime": {
+      "wins": 0,
+      "podiums": 1,
+      "poles": 1,
+      "fastestLaps": 2,
+      "championships": 0,
+      "starts": 272,
+      "points": 636
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 12, "points": 0, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "sainz",
+    "number": 55,
+    "firstName": "Carlos",
+    "lastName": "Sainz",
+    "team": "Williams",
+    "teamId": "williams",
+    "teamColor": "#64C4FF",
+    "country": "Spain",
+    "countryCode": "ES",
+    "image": "/drivers/Carlos-Sainz.png",
+    "bio": "Carlos Sainz is a Spanish Formula 1 driver racing for Williams. A multiple Grand Prix winner, he is recognized for his racecraft, consistency, and technical feedback.",
+    "season": {
+      "year": 2026,
+      "position": 16,
+      "points": 11,
+      "grandPrixPoints": 11,
+      "sprintPoints": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 3,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 4,
+      "podiums": 29,
+      "poles": 6,
+      "fastestLaps": 5,
+      "championships": 0,
+      "starts": 252,
+      "points": 1347.5
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 14, "points": 0, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "ocon",
+    "number": 31,
+    "firstName": "Esteban",
+    "lastName": "Ocon",
+    "team": "Haas F1 Team",
+    "teamId": "haas",
+    "teamColor": "#B6BABD",
+    "country": "France",
+    "countryCode": "FR",
+    "image": "/drivers/Ocon.png",
+    "bio": "Esteban Ocon is a French Formula 1 driver competing for Haas. A Grand Prix winner, he is known for his determination and ability to fight for positions in close battles.",
+    "season": {
+      "year": 2026,
+      "position": 17,
+      "points": 7,
+      "grandPrixPoints": 7,
+      "sprintPoints": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "starts": 18,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 1,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 1,
+      "podiums": 4,
+      "poles": 0,
+      "fastestLaps": 0,
+      "championships": 0,
+      "starts": 198,
+      "points": 490
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Brazil", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Las Vegas", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Qatar", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Abu Dhabi", "position": null, "points": null, "pole": null, "fastestLap": null }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
@@ -3172,15 +4131,31 @@
     "country": "Spain",
     "countryCode": "ES",
     "image": "/drivers/fernando-alonso.png",
+<<<<<<< HEAD
     "bio": "Fernando Alonso finally opened his 2026 season points tally thanks to Sergio Pérez's post-race penalty at Monaco. The two-time world champion has endured a frustrating start to the year with Aston Martin, and will be hoping the team makes significant development steps.",
+=======
+    "bio": "Fernando Alonso is a Spanish Formula 1 driver for Aston Martin. A two-time World Champion and one of the sport's most experienced competitors, he is renowned for his racecraft and longevity.",
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     "season": {
       "year": 2026,
-      "points": 1,
+      "position": 18,
+      "points": 7,
+      "grandPrixPoints": 7,
+      "sprintPoints": 0,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
       "fastestLaps": 0,
+<<<<<<< HEAD
       "starts": 2
+=======
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 9,
+      "dns": 0
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     },
     "allTime": {
       "wins": 32,
@@ -3188,6 +4163,7 @@
       "poles": 22,
       "fastestLaps": 24,
       "championships": 2,
+<<<<<<< HEAD
       "starts": 402
     },
     "seasonStats": [
@@ -3345,6 +4321,227 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "starts": 450,
+      "points": 2400
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 9, "points": 2, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 16, "points": 0, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "albon",
+    "number": 23,
+    "firstName": "Alexander",
+    "lastName": "Albon",
+    "team": "Williams",
+    "teamId": "williams",
+    "teamColor": "#64C4FF",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "image": "/drivers/Alex-Albon.png",
+    "bio": "Alexander Albon is a Thai Formula 1 driver racing for Williams. Known for his smooth driving style and consistency, he continues to lead the team's efforts on the grid.",
+    "season": {
+      "year": 2026,
+      "position": 19,
+      "points": 5,
+      "grandPrixPoints": 5,
+      "sprintPoints": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "starts": 21,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 6,
+      "dns": 2
+    },
+    "allTime": {
+      "wins": 0,
+      "podiums": 2,
+      "poles": 0,
+      "fastestLaps": 0,
+      "championships": 0,
+      "starts": 149,
+      "points": 318
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 20, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 8, "points": 4, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 17, "points": 0, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "tsunoda",
+    "number": 22,
+    "firstName": "Yuki",
+    "lastName": "Tsunoda",
+    "team": "Racing Bulls",
+    "teamId": "racing-bulls",
+    "teamColor": "#6692FF",
+    "country": "Japan",
+    "countryCode": "JP",
+    "image": "/drivers/yuki.png",
+    "bio": "Yuki Tsunoda is a Japanese Formula 1 driver who made limited appearances for Racing Bulls during the 2026 season. Known for his aggressive driving and energetic personality, he remains part of the Red Bull driver programme.",
+    "season": {
+      "year": 2026,
+      "position": 20,
+      "points": 1,
+      "grandPrixPoints": 1,
+      "sprintPoints": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "starts": 3,
+      "sprintStarts": 0,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 0,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 1,
+      "championships": 0,
+      "starts": 114,
+      "points": 125
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "China", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Japan", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Miami", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Canada", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Monaco", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Barcelona", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Great Britain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Belgium", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Hungary", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Netherlands", "position": 11, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Azerbaijan", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Bahrain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Singapore", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "United States", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Mexico City", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Brazil", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Las Vegas", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Qatar", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Abu Dhabi", "position": null, "points": null, "pole": null, "fastestLap": null }
+    ]
+  },
+  {
+    "id": "hirakawa",
+    "number": 50,
+    "firstName": "Ryo",
+    "lastName": "Hirakawa",
+    "team": "Haas F1 Team",
+    "teamId": "haas",
+    "teamColor": "#B6BABD",
+    "country": "Japan",
+    "countryCode": "JP",
+    "image": "/drivers/ryu.webp",
+    "bio": "Ryo Hirakawa is a Japanese racing driver who made his Formula 1 debut with Haas at the 2026 Mexico City Grand Prix. An accomplished endurance racer, he brings significant international racing experience to the team.",
+    "season": {
+      "year": 2026,
+      "position": 21,
+      "points": 1,
+      "grandPrixPoints": 1,
+      "sprintPoints": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "starts": 1,
+      "sprintStarts": 0,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 0,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "championships": 0,
+      "starts": 1,
+      "points": 1
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "China", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Japan", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Miami", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Canada", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Monaco", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Barcelona", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Austria", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Great Britain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Belgium", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Hungary", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Netherlands", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Italy", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Spain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Azerbaijan", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Bahrain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Singapore", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "United States", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Mexico City", "position": 10, "points": 1, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Las Vegas", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Qatar", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Abu Dhabi", "position": null, "points": null, "pole": null, "fastestLap": null }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
@@ -3358,15 +4555,27 @@
     "country": "Canada",
     "countryCode": "CA",
     "image": "/drivers/LanceStroll.png",
-    "bio": "Lance Stroll continues with Aston Martin in 2026, working alongside Fernando Alonso as the team develops its new generation car.",
+    "bio": "Lance Stroll is a Canadian Formula 1 driver for Aston Martin. A multiple podium finisher, he brings years of experience and race-winning potential to the team.",
     "season": {
       "year": 2026,
+      "position": 22,
       "points": 0,
+      "grandPrixPoints": 0,
+      "sprintPoints": 0,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
       "fastestLaps": 0,
+<<<<<<< HEAD
       "starts": 0
+=======
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 14,
+      "dns": 0
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     },
     "allTime": {
       "wins": 0,
@@ -3374,6 +4583,7 @@
       "poles": 1,
       "fastestLaps": 0,
       "championships": 0,
+<<<<<<< HEAD
       "starts": 174
     },
     "seasonStats": [
@@ -3903,6 +5113,35 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "starts": 212,
+      "points": 325
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 12, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 18, "points": 0, "pole": false, "fastestLap": false }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   },
   {
@@ -3912,19 +5151,31 @@
     "lastName": "Bottas",
     "team": "Cadillac",
     "teamId": "cadillac",
-    "teamColor": "#FFFFFF",
+    "teamColor": "#D9D9D9",
     "country": "Finland",
     "countryCode": "FI",
-    "image": "/drivers/Valtteri-Bottas.png",
-    "bio": "Valtteri Bottas joins Cadillac with extensive Mercedes experience and race-winning pedigree.",
+    "image": "/drivers/Valterri.png",
+    "bio": "Valtteri Bottas is a Finnish Formula 1 driver racing for Cadillac. A ten-time Grand Prix winner and former Mercedes driver, he brings extensive experience to the new team.",
     "season": {
       "year": 2026,
+      "position": 23,
       "points": 0,
+      "grandPrixPoints": 0,
+      "sprintPoints": 0,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
       "fastestLaps": 0,
+<<<<<<< HEAD
       "starts": 0
+=======
+      "starts": 22,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 11,
+      "dns": 1
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     },
     "allTime": {
       "wins": 10,
@@ -3932,6 +5183,7 @@
       "poles": 20,
       "fastestLaps": 19,
       "championships": 0,
+<<<<<<< HEAD
       "starts": 252
     },
     "seasonStats": [
@@ -4089,6 +5341,163 @@
         "pole": null,
         "fastestLap": null
       }
+=======
+      "starts": 268,
+      "points": 1797
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 13, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": null, "points": 0, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "perez",
+    "number": 11,
+    "firstName": "Sergio",
+    "lastName": "Perez",
+    "team": "Cadillac",
+    "teamId": "cadillac",
+    "teamColor": "#D9D9D9",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "image": "/drivers/checo.png",
+    "bio": "Sergio Perez is a Mexican Formula 1 driver racing for Cadillac. A six-time Grand Prix winner, he returned to the grid to help establish the team's presence in Formula 1.",
+    "season": {
+      "year": 2026,
+      "position": 24,
+      "points": 0,
+      "grandPrixPoints": 0,
+      "sprintPoints": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "starts": 23,
+      "sprintStarts": 6,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 6,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 6,
+      "podiums": 39,
+      "poles": 3,
+      "fastestLaps": 12,
+      "championships": 0,
+      "starts": 304,
+      "points": 1638
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "China", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Japan", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Miami", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Canada", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Monaco", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Barcelona", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Austria", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Great Britain", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Belgium", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Hungary", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Netherlands", "position": 15, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Italy", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Spain", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Azerbaijan", "position": 14, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Bahrain", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Singapore", "position": 17, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "United States", "position": 19, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Mexico City", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Brazil", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": null, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 18, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 19, "points": 0, "pole": false, "fastestLap": false }
+    ]
+  },
+  {
+    "id": "camara",
+    "number": 51,
+    "firstName": "Rafael",
+    "lastName": "Camara",
+    "team": "Haas F1 Team",
+    "teamId": "haas",
+    "teamColor": "#B6BABD",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "image": "/drivers/camara.webp",
+    "bio": "Rafael Camara is a Brazilian racing driver who made his Formula 1 debut with Haas during the 2026 season. A successful junior-category driver, he is preparing for his first full-time Formula 1 campaign.",
+    "season": {
+      "year": 2026,
+      "position": 25,
+      "points": 0,
+      "grandPrixPoints": 0,
+      "sprintPoints": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "starts": 4,
+      "sprintStarts": 0,
+      "sprintWins": 0,
+      "sprintPodiums": 0,
+      "dnfs": 0,
+      "dns": 0
+    },
+    "allTime": {
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "championships": 0,
+      "starts": 4,
+      "points": 0
+    },
+    "seasonStats": [
+      { "race": "Australia", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "China", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Japan", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Miami", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Canada", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Monaco", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Barcelona", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Austria", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Great Britain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Belgium", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Hungary", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Netherlands", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Italy", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Spain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Azerbaijan", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Bahrain", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Singapore", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "United States", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Mexico City", "position": null, "points": null, "pole": null, "fastestLap": null },
+      { "race": "Brazil", "position": 20, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Las Vegas", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Qatar", "position": 16, "points": 0, "pole": false, "fastestLap": false },
+      { "race": "Abu Dhabi", "position": 15, "points": 0, "pole": false, "fastestLap": false }
+>>>>>>> 554b9fb (major update for the end of the 2026 season)
     ]
   }
 ]

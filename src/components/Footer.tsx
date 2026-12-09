@@ -21,8 +21,8 @@ export default function Footer() {
       {/* Top accent bar */}
       <div className="h-0.5 bg-f1-accent" />
 
-      <div className="section-padding py-8 md:py-10">
-        <div className="max-w-7xl mx-auto">
+      <div className="page-container py-8 md:py-10">
+        <div className="w-full">
           {/* Main row */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1fr_auto_auto] gap-8 md:gap-10 lg:gap-16 mb-8 md:mb-10">
             {/* Brand */}
@@ -33,7 +33,7 @@ export default function Footer() {
                   alt="F1"
                   className="w-8 h-8 md:w-10 md:h-10"
                 />
-                <span className="font-display font-black uppercase text-white tracking-wide text-sm md:text-base">
+                <span className="font-display font-black uppercase text-f1-text tracking-wide text-sm md:text-base">
                   Hub
                 </span>
               </Link>
@@ -53,7 +53,7 @@ export default function Footer() {
                   <li key={link.path}>
                     <Link
                       to={link.path}
-                      className="text-[12px] md:text-[13px] text-f1-muted hover:text-white transition-colors"
+                      className="text-[12px] md:text-[13px] text-f1-muted hover:text-f1-text transition-colors"
                     >
                       {link.label}
                     </Link>

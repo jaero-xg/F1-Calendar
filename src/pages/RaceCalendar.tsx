@@ -21,11 +21,7 @@ function FilterButton({
   return (
     <button
       onClick={onClick}
-      className={`px-2.5 sm:px-3 md:px-4 py-1.5 sm:py-2 text-[11px] sm:text-xs md:text-sm font-medium transition-all rounded-sm ${
-        active
-          ? "bg-f1-accent text-white"
-          : "bg-f1-surface text-f1-muted hover:text-white border border-f1-border/50"
-      }`}
+      className={`px-2.5 sm:px-3 md:px-4 py-1.5 sm:py-2 text-[11px] sm:text-xs md:text-sm font-medium transition-all rounded-lg ${active ? "bg-f1-accent text-white" : "bg-f1-surface text-f1-muted hover:text-f1-text border border-f1-border/50"}`}
     >
       {children}
     </button>
@@ -101,7 +97,7 @@ export default function RaceCalendar() {
 
   return (
     <div className="py-4 sm:py-6 md:py-8 lg:py-10 border-b border-f1-border">
-      <div className="px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12">
+      <div className="page-container">
         {/* Page Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -115,7 +111,7 @@ export default function RaceCalendar() {
                 2026 Season
               </span>
             </div>
-            <h1 className="font-display text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold uppercase text-white leading-tight">
+            <h1 className="font-display text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold uppercase text-f1-text leading-tight">
               Calendar
             </h1>
           </div>

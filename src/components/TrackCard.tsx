@@ -28,12 +28,9 @@ export default function TrackCard({ track, index }: TrackCardProps) {
         {/* ═══════════════════════════════════════════════════════
             DESKTOP: Vertical Card (sm and up)
             ═══════════════════════════════════════════════════════ */}
-        <article className="hidden sm:flex group bg-f1-card hover:bg-f1-surface/30 active:bg-f1-surface/50 transition-all duration-200 flex-col h-full border border-f1-border hover:border-f1-border/80 overflow-hidden rounded-sm">
-          {/* Top accent line */}
-          <div className="h-0.5 bg-f1-border group-hover:bg-f1-accent transition-colors duration-200" />
-
+        <article className="hidden sm:flex group bg-f1-card hover:bg-f1-surface/30 active:bg-f1-surface/50 transition-all duration-200 flex-col h-full border border-f1-border hover:border-f1-border/80 overflow-hidden rounded-xl shadow-sm hover:shadow-md">
           {/* Header: Type + First GP */}
-          <header className="px-4 py-2.5 border-b border-f1-border flex items-center justify-between gap-3">
+          <header className="px-5 py-2.5 border-b border-f1-border flex items-center justify-between gap-3">
             <span className="font-mono text-[10px] uppercase tracking-widest text-f1-muted">
               {trackType}
             </span>
@@ -42,7 +39,7 @@ export default function TrackCard({ track, index }: TrackCardProps) {
             </span>
           </header>
 
-          <div className="p-4 flex flex-col flex-1">
+          <div className="p-5 flex flex-col flex-1">
             {/* Location + flag + name */}
             <div className="mb-3">
               <div className="flex items-center gap-1.5 mb-1">
@@ -55,18 +52,18 @@ export default function TrackCard({ track, index }: TrackCardProps) {
                   {track.country} · {track.location}
                 </span>
               </div>
-              <h3 className="font-display text-lg md:text-xl font-extrabold uppercase text-white leading-tight group-hover:text-f1-accent transition-colors duration-200">
+              <h3 className="font-display text-lg md:text-xl font-extrabold uppercase text-f1-text leading-tight group-hover:text-f1-accent transition-colors duration-200">
                 {track.name}
               </h3>
             </div>
 
             {/* Circuit layout */}
-            <div className="flex-1 min-h-[120px] md:min-h-[140px] flex items-center justify-center mb-3 border border-f1-border/30 overflow-hidden bg-f1-surface/20 group-hover:bg-f1-surface/30 transition-colors rounded-sm">
+            <div className="flex-1 min-h-[120px] md:min-h-[140px] flex items-center justify-center mb-3 border border-f1-border/30 overflow-hidden bg-f1-surface/20 group-hover:bg-f1-surface/30 transition-colors rounded-lg">
               {track.circuitSvg ? (
                 <img
                   src={track.circuitSvg}
                   alt={`${track.name} layout`}
-                  className="w-full h-full object-contain p-3 md:p-4 brightness-0 invert opacity-60 group-hover:opacity-80 transition-opacity duration-200"
+                  className="w-full h-full object-contain p-3 md:p-4 brightness-0 opacity-60 group-hover:opacity-80 transition-opacity duration-200"
                 />
               ) : (
                 <div className="flex flex-col items-center gap-2 text-f1-muted">
@@ -85,7 +82,7 @@ export default function TrackCard({ track, index }: TrackCardProps) {
                   <Ruler size={11} className="shrink-0" />
                   Length
                 </span>
-                <span className="font-mono text-[12px] text-white tabular-nums font-semibold">
+                <span className="font-mono text-[12px] text-f1-text tabular-nums font-semibold">
                   {track.length}
                 </span>
               </div>
@@ -94,7 +91,7 @@ export default function TrackCard({ track, index }: TrackCardProps) {
                   <CornerRightUp size={11} className="shrink-0" />
                   Turns
                 </span>
-                <span className="font-mono text-[12px] text-white tabular-nums font-semibold">
+                <span className="font-mono text-[12px] text-f1-text tabular-nums font-semibold">
                   {track.turns}
                 </span>
               </div>
@@ -103,7 +100,7 @@ export default function TrackCard({ track, index }: TrackCardProps) {
                   <Timer size={11} className="shrink-0" />
                   Lap Record
                 </span>
-                <span className="font-mono text-[12px] text-white tabular-nums font-semibold">
+                <span className="font-mono text-[12px] text-f1-text tabular-nums font-semibold">
                   {track.lapRecord}
                 </span>
               </div>
@@ -114,7 +111,7 @@ export default function TrackCard({ track, index }: TrackCardProps) {
         {/* ═══════════════════════════════════════════════════════
             MOBILE: Horizontal Card (below sm)
             ═══════════════════════════════════════════════════════ */}
-        <article className="sm:hidden group bg-f1-card active:bg-f1-surface/50 transition-all duration-200 border border-f1-border overflow-hidden rounded-sm relative">
+        <article className="sm:hidden group bg-f1-card active:bg-f1-surface/50 transition-all duration-200 border border-f1-border overflow-hidden rounded-xl relative shadow-sm hover:shadow-md">
           {/* Left accent line */}
           <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-f1-border group-hover:bg-f1-accent transition-colors duration-200" />
 
@@ -125,7 +122,7 @@ export default function TrackCard({ track, index }: TrackCardProps) {
                 <img
                   src={track.circuitSvg}
                   alt={`${track.name} layout`}
-                  className="w-full h-full object-contain p-2 brightness-0 invert opacity-50"
+                  className="w-full h-full object-contain p-2 brightness-0 opacity-50"
                 />
               ) : (
                 <Route size={16} className="text-f1-muted/30" />
@@ -133,7 +130,7 @@ export default function TrackCard({ track, index }: TrackCardProps) {
             </div>
 
             {/* Right content */}
-            <div className="flex flex-col flex-1 min-w-0 px-3 py-2.5 gap-2">
+            <div className="flex flex-col flex-1 min-w-0 px-4 py-2.5 gap-2">
               {/* Top row: Flag + Type + First GP */}
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-1.5">
@@ -157,7 +154,7 @@ export default function TrackCard({ track, index }: TrackCardProps) {
                     {track.country} · {track.location}
                   </span>
                 </div>
-                <h3 className="font-display text-[15px] font-extrabold uppercase leading-tight text-white group-hover:text-f1-accent transition-colors duration-200 truncate">
+                <h3 className="font-display text-[15px] font-extrabold uppercase leading-tight text-f1-text group-hover:text-f1-accent transition-colors duration-200 truncate">
                   {track.name}
                 </h3>
               </div>
@@ -166,21 +163,21 @@ export default function TrackCard({ track, index }: TrackCardProps) {
               <div className="flex items-center gap-2 pt-1.5 border-t border-f1-border/30">
                 <div className="flex items-center gap-1 min-w-0">
                   <Ruler size={9} className="text-f1-muted shrink-0" />
-                  <span className="font-mono text-[11px] text-white font-medium tabular-nums truncate">
+                  <span className="font-mono text-[11px] text-f1-text font-medium tabular-nums truncate">
                     {track.length}
                   </span>
                 </div>
                 <span className="text-f1-border/30">|</span>
                 <div className="flex items-center gap-1 min-w-0">
                   <CornerRightUp size={9} className="text-f1-muted shrink-0" />
-                  <span className="font-mono text-[11px] text-white font-medium tabular-nums">
+                  <span className="font-mono text-[11px] text-f1-text font-medium tabular-nums">
                     {track.turns}
                   </span>
                 </div>
                 <span className="text-f1-border/30">|</span>
                 <div className="flex items-center gap-1 min-w-0">
                   <Timer size={9} className="text-f1-muted shrink-0" />
-                  <span className="font-mono text-[11px] text-white font-medium tabular-nums truncate">
+                  <span className="font-mono text-[11px] text-f1-text font-medium tabular-nums truncate">
                     {track.lapRecord}
                   </span>
                 </div>

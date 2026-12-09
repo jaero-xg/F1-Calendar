@@ -43,7 +43,7 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
 
   const stats = mode === "2026" ? stats2026 : statsAllTime;
 
-  // Mobile: clean stats without redundancy
+  // Mobile stats
   const mobileStats =
     mode === "2026"
       ? [
@@ -53,10 +53,7 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
           { label: "Poles", value: driver.season.poles },
         ]
       : [
-          {
-            label: "WDC",
-            value: driver.allTime.championships,
-          },
+          { label: "WDC", value: driver.allTime.championships },
           { label: "Wins", value: driver.allTime.wins },
           { label: "Podiums", value: driver.allTime.podiums },
           { label: "Poles", value: driver.allTime.poles },
@@ -71,18 +68,16 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
       className="h-full"
     >
       <Link to={`/driver/${driver.id}`} className="block h-full">
-        {/* ── DESKTOP: vertical card ── */}
-        <article className="hidden sm:flex group bg-f1-card hover:bg-f1-surface/30 active:bg-f1-surface/50 transition-colors flex-col h-full border border-f1-border overflow-hidden">
-          <div className="h-0.5 bg-f1-border group-hover:bg-f1-accent transition-colors" />
-
-          <header className="px-4 py-3 border-b border-f1-border flex items-center justify-between">
+        {/* DESKTOP: Vertical Card */}
+        <article className="hidden sm:flex group bg-f1-card hover:bg-f1-surface/30 active:bg-f1-surface/50 transition-colors flex-col h-full border border-f1-border overflow-hidden rounded-xl shadow-sm hover:shadow-md">
+          <header className="px-5 py-3 border-b border-f1-border flex items-center justify-between">
             <span
               className="font-mono text-[10px] uppercase tracking-widest font-semibold"
               style={{ color: driver.teamColor }}
             >
               #{driver.number}
             </span>
-            {/* Team Logo instead of text */}
+
             {team && !logoError ? (
               <Link
                 to={`/team/${team.id}`}
@@ -107,7 +102,7 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
             )}
           </header>
 
-          <div className="p-4 flex flex-col flex-1">
+          <div className="p-5 flex flex-col flex-1">
             <div className="mb-3">
               <div className="flex items-center gap-2 mb-1">
                 <span
@@ -117,17 +112,18 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
                   {driver.country}
                 </p>
               </div>
+
               <h3 className="font-display text-xl font-extrabold uppercase leading-tight group-hover:text-f1-accent transition-colors">
                 <span className="text-f1-muted font-normal">
                   {driver.firstName}{" "}
                 </span>
-                <span className="text-white">{driver.lastName}</span>
+                <span className="text-f1-text">{driver.lastName}</span>
               </h3>
             </div>
 
-            {/* IMAGE CONTAINER - anchored to bottom */}
+            {/* Driver Image */}
             <div
-              className="flex-1 min-h-[130px] flex items-end justify-center mb-3 border border-f1-border/40 overflow-hidden "
+              className="flex-1 min-h-[130px] flex items-end justify-center mb-3 border border-f1-border/40 overflow-hidden rounded-lg"
               style={{ backgroundColor: driver.teamColor + "10" }}
             >
               <img
@@ -138,6 +134,7 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
               />
             </div>
 
+            {/* Driver Statistics */}
             <div className="flex flex-col divide-y divide-f1-border/50">
               {stats.map((stat) => (
                 <div
@@ -148,7 +145,8 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
                     <stat.icon size={11} className="shrink-0" />
                     {stat.label}
                   </span>
-                  <span className="font-mono text-[12px] text-white tabular-nums font-semibold">
+
+                  <span className="font-mono text-[12px] text-f1-text tabular-nums font-semibold">
                     {stat.value}
                   </span>
                 </div>
@@ -157,29 +155,26 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
           </div>
         </article>
 
-        {/* ── MOBILE: horizontal card ── */}
-        <article className="sm:hidden group bg-f1-card active:bg-f1-surface/50 transition-colors border border-f1-border overflow-hidden relative">
-          <div
-            className="absolute left-0 top-0 bottom-0 w-[3px]"
-            style={{ backgroundColor: driver.teamColor + "99" }}
-          />
-
-          <div className="flex pl-[3px] h-[100px]">
-            {/* Image - anchored to bottom */}
-            <div
-              className="w-[80px] shrink-0 h-full flex items-end justify-center overflow-hidden"
-              style={{ backgroundColor: driver.teamColor + "18" }}
-            >
-              <img
-                src={driver.image}
-                alt={fullName}
-                className="w-full h-full object-contain object-bottom"
-                loading="lazy"
-              />
+        {/* MOBILE: Horizontal Card */}
+        <article className="sm:hidden group bg-f1-card active:bg-f1-surface/50 transition-colors border border-f1-border overflow-hidden rounded-xl shadow-sm hover:shadow-md">
+          <div className="flex h-[100px]">
+            {/* Driver Image */}
+            <div className="w-[105px] shrink-0 h-full flex items-center justify-center p-1.5">
+              <div
+                className="w-full h-full flex items-end justify-center overflow-hidden rounded-lg border border-f1-border/60"
+                style={{ backgroundColor: driver.teamColor + "18" }}
+              >
+                <img
+                  src={driver.image}
+                  alt={fullName}
+                  className="w-full h-full object-contain object-bottom"
+                  loading="lazy"
+                />
+              </div>
             </div>
 
-            {/* Right content */}
-            <div className="flex flex-col flex-1 min-w-0 px-3 py-2 justify-between">
+            {/* Right Content */}
+            <div className="flex flex-col flex-1 min-w-0 px-4 py-2 justify-between">
               <div className="flex items-center justify-between">
                 <span
                   className="font-mono text-[11px] uppercase tracking-widest font-bold"
@@ -187,7 +182,7 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
                 >
                   #{driver.number}
                 </span>
-                {/* Team Logo on mobile */}
+
                 {team && !logoError ? (
                   <Link
                     to={`/team/${team.id}`}
@@ -221,11 +216,13 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
                     {driver.firstName}
                   </span>
                 </div>
+
                 <h3 className="font-display text-[16px] font-extrabold uppercase leading-none group-hover:text-f1-accent transition-colors">
                   {driver.lastName}
                 </h3>
               </div>
 
+              {/* Mobile Statistics */}
               <div className="flex items-end gap-4 pt-1.5 border-t border-f1-border/40">
                 {mobileStats.map((item, i) => (
                   <div key={item.label} className="flex items-end gap-4">
@@ -233,10 +230,12 @@ export default function DriverCard({ driver, index, mode }: DriverCardProps) {
                       <span className="font-mono text-[8px] uppercase tracking-widest text-f1-muted leading-none whitespace-nowrap">
                         {item.label}
                       </span>
+
                       <span className="font-mono text-[14px] font-bold tabular-nums leading-none">
                         {item.value}
                       </span>
                     </div>
+
                     {i < mobileStats.length - 1 && (
                       <div className="w-px h-6 bg-f1-border/50 mb-px" />
                     )}

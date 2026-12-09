@@ -15,7 +15,6 @@ export default function TeamCard({ team, index }: TeamCardProps) {
   const [liveryError, setLiveryError] = useState(false);
   const [logoError, setLogoError] = useState(false);
 
-  // Calculate team stats from API driver data if available
   const teamDrivers = data?.drivers?.filter((d) => d.teamId === team.id) || [];
   const seasonPoints = teamDrivers.reduce((sum, d) => sum + d.season.points, 0);
   const seasonWins = teamDrivers.reduce((sum, d) => sum + d.season.wins, 0);
@@ -45,24 +44,9 @@ export default function TeamCard({ team, index }: TeamCardProps) {
       className="h-full"
     >
       <Link to={`/team/${team.id}`} className="block h-full">
-        {/* ═══════════════════════════════════════════════════════
-            DESKTOP: vertical card
-            ═══════════════════════════════════════════════════════ */}
-        <article className="hidden sm:flex group bg-f1-card hover:bg-f1-surface/30 active:bg-f1-surface/50 transition-colors flex-col h-full border border-f1-border overflow-hidden ">
-          {/* Top accent bar */}
-          <div
-            className="h-1 bg-f1-border transition-colors"
-            style={{ "--team-color": team.color } as React.CSSProperties}
-            onMouseEnter={(e) =>
-              ((e.currentTarget as HTMLElement).style.backgroundColor =
-                team.color)
-            }
-            onMouseLeave={(e) =>
-              ((e.currentTarget as HTMLElement).style.backgroundColor = "")
-            }
-          />
-
-          {/* ── Livery Image Section ── */}
+        {/* DESKTOP: vertical card */}
+        <article className="hidden sm:flex group bg-f1-card hover:bg-f1-surface/30 active:bg-f1-surface/50 transition-colors flex-col h-full border border-f1-border overflow-hidden rounded-xl shadow-sm hover:shadow-md">
+          {/* Livery Image Section */}
           <div
             className="relative h-[160px] md:h-[180px] overflow-hidden"
             style={{ backgroundColor: team.color + "08" }}
@@ -84,12 +68,11 @@ export default function TeamCard({ team, index }: TeamCardProps) {
               </div>
             )}
 
-            {/* Gradient overlay at bottom for text readability */}
             <div className="absolute bottom-0 left-0 right-0 h-8 bg-gradient-to-t from-f1-card to-transparent" />
 
-            {/* Logo badge - top right */}
+            {/* Logo badge */}
             {!logoError && (
-              <div className="absolute top-2 right-2 bg-f1-card/80 backdrop-blur-sm border border-f1-border/40  p-1.5">
+              <div className="absolute top-4 right-4 p-2">
                 <img
                   src={team.logo}
                   alt={`${team.shortName} logo`}
@@ -101,10 +84,9 @@ export default function TeamCard({ team, index }: TeamCardProps) {
             )}
           </div>
 
-          {/* ── Header ── */}
-          <header className="px-4 py-2.5 border-b border-f1-border flex items-center justify-between">
+          {/* Header */}
+          <header className="px-5 py-3 border-b border-f1-border flex items-center justify-between gap-3">
             <div className="flex items-center gap-2">
-              {/* Country Flag */}
               <span
                 className={`fi fi-${team.countryCode.toLowerCase()} text-sm`}
               />
@@ -120,15 +102,15 @@ export default function TeamCard({ team, index }: TeamCardProps) {
             </span>
           </header>
 
-          {/* ── Content ── */}
-          <div className="p-4 flex flex-col flex-1">
+          {/* Content */}
+          <div className="p-5 flex flex-col flex-1">
             <div className="mb-3">
               <div className="flex items-center gap-2 mb-1">
                 <p className="font-mono text-[10px] uppercase tracking-widest text-f1-muted">
                   {team.base.split(",").pop()?.trim()}
                 </p>
               </div>
-              <h3 className="font-display text-xl font-extrabold uppercase leading-tight text-white group-hover:text-f1-accent transition-colors">
+              <h3 className="font-display text-xl font-extrabold uppercase leading-tight text-f1-text group-hover:text-f1-accent transition-colors">
                 {team.shortName}
               </h3>
               <p className="text-[11px] text-f1-muted mt-0.5">
@@ -138,18 +120,18 @@ export default function TeamCard({ team, index }: TeamCardProps) {
 
             {/* 2026 Season mini-stats */}
             {teamDrivers.length > 0 && (
-              <div className="mb-3 px-2.5 py-2 bg-f1-surface/30  border border-f1-border/30">
+              <div className="mb-3 px-3 py-2.5 bg-f1-surface/30 border border-f1-border/30 rounded-md">
                 <span className="font-mono text-[9px] uppercase tracking-widest text-f1-accent">
                   2026 Season
                 </span>
                 <div className="flex gap-3 mt-1.5">
-                  <span className="font-mono text-[11px] text-white">
+                  <span className="font-mono text-[11px] text-f1-text">
                     <span className="text-f1-muted">Pts:</span> {seasonPoints}
                   </span>
-                  <span className="font-mono text-[11px] text-white">
+                  <span className="font-mono text-[11px] text-f1-text">
                     <span className="text-f1-muted">W:</span> {seasonWins}
                   </span>
-                  <span className="font-mono text-[11px] text-white">
+                  <span className="font-mono text-[11px] text-f1-text">
                     <span className="text-f1-muted">P:</span> {seasonPodiums}
                   </span>
                 </div>
@@ -167,7 +149,7 @@ export default function TeamCard({ team, index }: TeamCardProps) {
                     <stat.icon size={11} className="shrink-0" />
                     {stat.label}
                   </span>
-                  <span className="font-mono text-[12px] text-white tabular-nums font-semibold">
+                  <span className="font-mono text-[12px] text-f1-text tabular-nums font-semibold">
                     {stat.value}
                   </span>
                 </div>
@@ -176,22 +158,13 @@ export default function TeamCard({ team, index }: TeamCardProps) {
           </div>
         </article>
 
-        {/* ═══════════════════════════════════════════════════════
-            MOBILE: horizontal card
-            ═══════════════════════════════════════════════════════ */}
-        <article className="sm:hidden group bg-f1-card active:bg-f1-surface/50 transition-colors border border-f1-border overflow-hidden  relative">
+        {/* MOBILE: horizontal card */}
+        <article className="sm:hidden group bg-f1-card active:bg-f1-surface/50 transition-colors border border-f1-border overflow-hidden relative rounded-xl shadow-sm hover:shadow-md">
           {/* Left accent bar */}
-          <div
-            className="absolute left-0 top-0 bottom-0 w-[3px]"
-            style={{ backgroundColor: team.color + "99" }}
-          />
 
-          <div className="flex pl-[3px]">
-            {/* Logo image - left side */}
-            <div
-              className="w-[110px] shrink-0 h-[120px] flex items-center justify-center overflow-hidden"
-              style={{ backgroundColor: team.color + "12" }}
-            >
+          <div className="flex">
+            {/* Logo image */}
+            <div className="w-[110px] shrink-0 h-[120px] flex items-center justify-center overflow-hidden">
               {!liveryError ? (
                 <img
                   src={team.logo}
@@ -208,8 +181,8 @@ export default function TeamCard({ team, index }: TeamCardProps) {
             </div>
 
             {/* Right content */}
-            <div className="flex flex-col flex-1 min-w-0 px-3 py-2.5 justify-between">
-              {/* Top row: flag + power unit + first entry */}
+            <div className="flex flex-col flex-1 min-w-0 px-4 py-2.5 justify-between">
+              {/* Top row */}
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-1.5">
                   <span

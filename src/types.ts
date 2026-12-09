@@ -95,6 +95,8 @@ export interface SectorTime {
   sector: number;
   bestTime: string;
   driver: string;
+  year?: number;
+  session?: SessionType;
 }
 
 export interface Track {

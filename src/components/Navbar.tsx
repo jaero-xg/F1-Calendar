@@ -23,11 +23,7 @@ function DesktopNavLink({
   return (
     <Link
       to={link.path}
-      className={`font-mono text-[11px] uppercase tracking-[0.1em] px-4 h-[52px] flex items-center border-b-2 transition-colors ${
-        isActive
-          ? "text-white border-f1-accent"
-          : "text-f1-muted border-transparent hover:text-white"
-      }`}
+      className={`font-mono text-[11px] uppercase tracking-[0.1em] px-4 h-[52px] flex items-center border-b-2 transition-colors ${isActive ? "text-f1-text border-f1-accent" : "text-f1-muted border-transparent hover:text-f1-text"}`}
     >
       {link.label}
     </Link>
@@ -49,9 +45,7 @@ function MobileNavLink({
   return (
     <Link
       to={link.path}
-      className={`flex flex-col items-center justify-center gap-1 px-3 py-1 rounded-sm transition-colors min-w-[60px] ${
-        isActive ? "text-f1-accent" : "text-f1-muted hover:text-white"
-      }`}
+      className={`flex flex-col items-center justify-center gap-1 px-3 py-1 rounded-lg transition-colors min-w-[60px] ${isActive ? "text-f1-accent" : "text-f1-muted hover:text-f1-text"}`}
     >
       <Icon size={20} strokeWidth={isActive ? 2.5 : 2} />
       <span className="font-mono text-[9px] uppercase tracking-[0.1em]">
@@ -77,7 +71,7 @@ export default function Navbar() {
         className="bg-f1-black border-b border-f1-border sticky top-0 z-50"
         style={{ paddingTop: "env(safe-area-inset-top)" }}
       >
-        <div className="px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12">
+        <div className="page-container">
           <div className="flex items-center h-[52px]">
             {/* Logo */}
             <Link to="/" className="flex items-center gap-2 mr-8 md:mr-10">
@@ -88,7 +82,7 @@ export default function Navbar() {
                 height="48"
                 className="h-8 w-auto md:h-10"
               />
-              <span className="font-display font-black uppercase text-white text-lg hidden sm:inline">
+              <span className="font-display font-black uppercase text-f1-text text-lg hidden sm:inline">
                 Hub
               </span>
             </Link>

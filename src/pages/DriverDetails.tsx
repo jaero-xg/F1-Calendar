@@ -20,11 +20,7 @@ function ModeButton({
   return (
     <button
       onClick={onClick}
-      className={`px-2.5 sm:px-3 md:px-4 py-1.5 sm:py-2 border font-mono text-[11px] sm:text-xs uppercase tracking-wider transition-all rounded-sm ${
-        active
-          ? "border-f1-accent text-f1-accent bg-f1-accent/5"
-          : "border-f1-border/50 text-f1-muted hover:text-white hover:border-f1-border"
-      }`}
+      className={`px-2.5 sm:px-3 md:px-4 py-1.5 sm:py-2 border font-mono text-[11px] sm:text-xs uppercase tracking-wider transition-all rounded-lg ${active ? "border-f1-accent text-f1-accent bg-f1-accent/5" : "border-f1-border/50 text-f1-muted hover:text-f1-text hover:border-f1-border"}`}
     >
       {children}
     </button>
@@ -52,7 +48,7 @@ function StatCard({
         size={14}
         className="mx-auto mb-1 sm:mb-1.5 md:mb-2 text-f1-muted"
       />
-      <p className="font-display text-lg sm:text-xl md:text-2xl lg:text-3xl font-extrabold text-white tabular-nums">
+      <p className="font-display text-lg sm:text-xl md:text-2xl lg:text-3xl font-extrabold text-f1-text tabular-nums">
         {stat.value}
       </p>
       <p className="font-mono text-[8px] sm:text-[9px] md:text-[10px] text-f1-muted uppercase tracking-[0.1em] mt-0.5 sm:mt-1">
@@ -83,7 +79,7 @@ function ResultRow({
       return <span className="text-f1-muted text-[11px] sm:text-xs">—</span>;
     if (pos === 99)
       return (
-        <span className="text-red-400 text-[11px] sm:text-xs font-bold">
+        <span className="text-red-600 text-[11px] sm:text-xs font-bold">
           DNF
         </span>
       );
@@ -106,7 +102,7 @@ function ResultRow({
         </span>
       );
     return (
-      <span className="text-white text-[11px] sm:text-xs font-medium">
+      <span className="text-f1-text text-[11px] sm:text-xs font-medium">
         {pos}th
       </span>
     );
@@ -119,7 +115,7 @@ function ResultRow({
       transition={{ delay: index * 0.04 }}
       className="grid grid-cols-[1fr_48px_48px_36px_36px] sm:grid-cols-[1fr_60px_60px_48px_48px] md:grid-cols-[1fr_80px_80px_60px_60px] gap-0 border-b border-f1-border/50 last:border-b-0 hover:bg-f1-surface/30 transition-colors"
     >
-      <div className="px-2 sm:px-3 md:px-4 py-2 sm:py-2.5 md:py-3 text-[11px] sm:text-xs md:text-sm font-medium text-white truncate">
+      <div className="px-2 sm:px-3 md:px-4 py-2 sm:py-2.5 md:py-3 text-[11px] sm:text-xs md:text-sm font-medium text-f1-text truncate">
         {stat.race}
       </div>
       <div className="px-2 sm:px-3 md:px-4 py-2 sm:py-2.5 md:py-3 text-center flex items-center justify-center">
@@ -127,7 +123,7 @@ function ResultRow({
       </div>
       <div className="px-2 sm:px-3 md:px-4 py-2 sm:py-2.5 md:py-3 text-center flex items-center justify-center">
         {stat.points !== null ? (
-          <span className="text-[11px] sm:text-xs md:text-sm text-white font-mono">
+          <span className="text-[11px] sm:text-xs md:text-sm text-f1-text font-mono">
             {stat.points}
           </span>
         ) : (
@@ -138,7 +134,7 @@ function ResultRow({
         {stat.pole ? (
           <Star
             size={11}
-            className="text-purple-400 sm:size-3 md:size-[14px]"
+            className="text-purple-600 sm:size-3 md:size-[14px]"
           />
         ) : (
           <span className="text-f1-muted text-[10px] sm:text-xs">—</span>
@@ -163,11 +159,11 @@ function ResultRow({
    ═══════════════════════════════════════════════════════════════ */
 function CareerStatCard({ label, value }: { label: string; value: number }) {
   return (
-    <div className="bg-f1-card p-3 sm:p-4 md:p-6 border border-f1-border/50 rounded-sm">
+    <div className="bg-f1-card p-3 sm:p-4 md:p-6 border border-f1-border/50 rounded-lg">
       <p className="font-mono text-[8px] sm:text-[9px] md:text-[10px] uppercase tracking-[0.12em] text-f1-muted mb-1 sm:mb-1.5 md:mb-2">
         {label}
       </p>
-      <p className="font-display text-lg sm:text-xl md:text-2xl font-extrabold text-white tabular-nums">
+      <p className="font-display text-lg sm:text-xl md:text-2xl font-extrabold text-f1-text tabular-nums">
         {value}
       </p>
     </div>
@@ -198,7 +194,7 @@ export default function DriverDetails() {
     return (
       <div className="min-h-screen flex items-center justify-center px-3">
         <div className="text-center">
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-extrabold uppercase text-white mb-4">
+          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-extrabold uppercase text-f1-text mb-4">
             Driver not found
           </h2>
           <Link
@@ -249,13 +245,13 @@ export default function DriverDetails() {
 
   return (
     <div className="py-4 sm:py-6 md:py-8 lg:py-10 border-b border-f1-border">
-      <div className="px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12">
-        <div className="max-w-7xl mx-auto">
+      <div className="page-container">
+        <div className="w-full">
           {/* Back link */}
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
             <Link
               to="/drivers"
-              className="inline-flex items-center gap-1.5 text-[11px] sm:text-sm text-f1-muted hover:text-white transition-colors mb-3 sm:mb-6"
+              className="inline-flex items-center gap-1.5 text-[11px] sm:text-sm text-f1-muted hover:text-f1-text transition-colors mb-3 sm:mb-6"
             >
               <ArrowLeft size={14} className="sm:size-4" /> All Drivers
             </Link>
@@ -269,7 +265,7 @@ export default function DriverDetails() {
             animate={{ opacity: 1, y: 0 }}
             className="mb-6 sm:mb-8 md:mb-10"
           >
-            <div className="border border-f1-border overflow-hidden rounded-sm">
+            <div className="border border-f1-border overflow-hidden rounded-xl">
               <div className="grid grid-cols-1 sm:grid-cols-[160px_1fr] md:grid-cols-[220px_1fr] lg:grid-cols-[260px_1fr]">
                 {/* Left: Image - anchored to bottom, no floating */}
                 <div
@@ -297,7 +293,7 @@ export default function DriverDetails() {
                     {team && !logoError ? (
                       <Link
                         to={`/team/${team.id}`}
-                        className="flex items-center gap-1.5 px-2 py-1 rounded-sm border border-f1-border/30 hover:border-f1-border/60 transition-colors"
+                        className="flex items-center gap-1.5 px-2 py-1 rounded-lg border border-f1-border/30 hover:border-f1-border/60 transition-colors"
                         style={{
                           backgroundColor: driver.teamColor + "10",
                         }}
@@ -318,7 +314,7 @@ export default function DriverDetails() {
                       </Link>
                     ) : (
                       <span
-                        className="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.15em] font-medium px-1.5 py-[2px] rounded-sm"
+                        className="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.15em] font-medium px-1.5 py-[2px] rounded-lg"
                         style={{
                           color: driver.teamColor,
                           backgroundColor: driver.teamColor + "15",
@@ -338,7 +334,7 @@ export default function DriverDetails() {
                     </div>
                   </div>
 
-                  <h1 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold uppercase tracking-tight text-white leading-tight mb-2 sm:mb-3">
+                  <h1 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold uppercase tracking-tight text-f1-text leading-tight mb-2 sm:mb-3">
                     {driver.firstName}{" "}
                     <span style={{ color: driver.teamColor }}>
                       {driver.lastName}
@@ -374,7 +370,7 @@ export default function DriverDetails() {
           {/* ═══════════════════════════════════════════════════════
               STATS GRID
               ═══════════════════════════════════════════════════════════════ */}
-          <div className="grid grid-cols-3 md:grid-cols-6 gap-px bg-f1-border rounded-sm overflow-hidden mb-6 sm:mb-8 md:mb-10">
+          <div className="grid grid-cols-3 md:grid-cols-6 gap-px bg-f1-border rounded-lg overflow-hidden mb-6 sm:mb-8 md:mb-10">
             {stats.map((stat, i) => (
               <StatCard key={stat.label} stat={stat} index={i} />
             ))}
@@ -389,7 +385,7 @@ export default function DriverDetails() {
               {mode === "2026" ? "2026 Season" : "All Time"}
             </span>
           </div>
-          <h2 className="font-display text-lg sm:text-xl md:text-2xl font-extrabold uppercase tracking-wide text-white mb-3 sm:mb-4 md:mb-6">
+          <h2 className="font-display text-lg sm:text-xl md:text-2xl font-extrabold uppercase tracking-wide text-f1-text mb-3 sm:mb-4 md:mb-6">
             {mode === "2026" ? "Race Results" : "Career Statistics"}
           </h2>
 
@@ -398,7 +394,7 @@ export default function DriverDetails() {
               ═══════════════════════════════════════════════════════════════ */}
           {mode === "2026" ? (
             completedRaces.length > 0 ? (
-              <div className="border border-f1-border overflow-hidden rounded-sm">
+              <div className="border border-f1-border overflow-hidden rounded-xl">
                 {/* Table Header */}
                 <div className="grid grid-cols-[1fr_48px_48px_36px_36px] sm:grid-cols-[1fr_60px_60px_48px_48px] md:grid-cols-[1fr_80px_80px_60px_60px] gap-0 border-b border-f1-border bg-f1-surface/30">
                   <div className="px-2 sm:px-3 md:px-4 py-2 sm:py-2.5 md:py-3 font-mono text-[8px] sm:text-[9px] md:text-[10px] uppercase tracking-[0.12em] text-f1-muted">
@@ -424,7 +420,7 @@ export default function DriverDetails() {
                 ))}
               </div>
             ) : (
-              <div className="border border-f1-border p-6 sm:p-8 md:p-12 text-center rounded-sm">
+              <div className="border border-f1-border p-6 sm:p-8 md:p-12 text-center rounded-lg">
                 <p className="text-f1-muted text-xs sm:text-sm">
                   No completed races yet.
                 </p>
