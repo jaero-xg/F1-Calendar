@@ -137,7 +137,6 @@ export default function TrackDetails() {
                 </span>
               </div>
 
-              {/* TRACK NAME */}
               <div className="flex items-start gap-3 sm:gap-4 mb-3">
                 <span
                   className={`fi fi-${track.countryCode.toLowerCase()} text-3xl sm:text-4xl md:text-5xl shrink-0`}
