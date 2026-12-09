@@ -117,8 +117,6 @@ export default function TrackDetails() {
           className="mb-6 sm:mb-8 md:mb-10"
         >
           <div className="border border-f1-border overflow-hidden rounded-xl bg-f1-card">
-            <div className="h-1 bg-f1-accent" />
-
             <div className="p-4 sm:p-6 md:p-8">
               {/* META INFORMATION */}
               <div className="flex flex-wrap items-center gap-2 mb-4">

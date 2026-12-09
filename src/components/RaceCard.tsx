@@ -260,7 +260,7 @@ export default function RaceCard({ race, index }: RaceCardProps) {
         <article className="sm:hidden group bg-f1-card active:bg-f1-surface/50 transition-all duration-200 border border-f1-border overflow-hidden relative rounded-xl shadow-sm hover:shadow-md">
           <div className="flex">
             {/* Circuit layout */}
-            <div className="w-[88px] shrink-0 flex items-center justify-center overflow-hidden bg-f1-surface/10">
+            <div className="w-[100px] shrink-0 flex items-center justify-center overflow-hidden bg-f1-surface/10">
               {race.circuitSvg ? (
                 <img
                   src={race.circuitSvg}

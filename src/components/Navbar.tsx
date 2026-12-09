@@ -10,9 +10,7 @@ const navLinks = [
   { label: "Tracks", path: "/tracks", icon: Map },
 ];
 
-/* ═══════════════════════════════════════════════════════════════
-   DESKTOP NAV LINK
-   ═══════════════════════════════════════════════════════════════ */
+/* DESKTOP NAV LINK */
 function DesktopNavLink({
   link,
   isActive,
@@ -23,16 +21,18 @@ function DesktopNavLink({
   return (
     <Link
       to={link.path}
-      className={`font-mono text-[11px] uppercase tracking-[0.1em] px-4 h-[52px] flex items-center border-b-2 transition-colors ${isActive ? "text-f1-text border-f1-accent" : "text-f1-muted border-transparent hover:text-f1-text"}`}
+      className={`font-mono text-[11px] uppercase tracking-[0.1em] px-4 h-[52px] flex items-center border-b-2 transition-colors ${
+        isActive
+          ? "text-f1-text border-f1-accent"
+          : "text-f1-muted border-transparent hover:text-f1-text"
+      }`}
     >
       {link.label}
     </Link>
   );
 }
 
-/* ═══════════════════════════════════════════════════════════════
-   MOBILE NAV LINK
-   ═══════════════════════════════════════════════════════════════ */
+/* MOBILE NAV LINK */
 function MobileNavLink({
   link,
   isActive,
@@ -45,9 +45,12 @@ function MobileNavLink({
   return (
     <Link
       to={link.path}
-      className={`flex flex-col items-center justify-center gap-1 px-3 py-1 rounded-lg transition-colors min-w-[60px] ${isActive ? "text-f1-accent" : "text-f1-muted hover:text-f1-text"}`}
+      className={`flex flex-1 flex-col items-center justify-center gap-1 py-2 transition-colors ${
+        isActive ? "text-f1-accent" : "text-f1-muted hover:text-f1-text"
+      }`}
     >
       <Icon size={20} strokeWidth={isActive ? 2.5 : 2} />
+
       <span className="font-mono text-[9px] uppercase tracking-[0.1em]">
         {link.label}
       </span>
@@ -55,15 +58,13 @@ function MobileNavLink({
   );
 }
 
-/* ═══════════════════════════════════════════════════════════════
-   NAVBAR
-   ═══════════════════════════════════════════════════════════════ */
+/* NAVBAR */
 export default function Navbar() {
   const location = useLocation();
 
   return (
     <>
-      {/* ─── TOP NAVBAR ─── */}
+      {/* TOP NAVBAR */}
       <motion.nav
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
@@ -82,12 +83,13 @@ export default function Navbar() {
                 height="48"
                 className="h-8 w-auto md:h-10"
               />
+
               <span className="font-display font-black uppercase text-f1-text text-lg hidden sm:inline">
                 Hub
               </span>
             </Link>
 
-            {/* Desktop links */}
+            {/* Desktop Links */}
             <div className="hidden md:flex items-center gap-0 flex-1">
               {navLinks.map((link) => (
                 <DesktopNavLink
@@ -98,9 +100,10 @@ export default function Navbar() {
               ))}
             </div>
 
-            {/* Live indicator */}
+            {/* Live Indicator */}
             <div className="hidden md:flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-f1-accent animate-pulse" />
+
               <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-f1-muted">
                 Live
               </span>
@@ -109,21 +112,28 @@ export default function Navbar() {
         </div>
       </motion.nav>
 
-      {/* ─── BOTTOM NAVBAR: Mobile only ─── */}
-      <nav
-        className="md:hidden fixed bottom-0 left-0 right-0 bg-f1-black border-t border-f1-border z-50"
-        style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
+      {/* FLOATING MOBILE NAVBAR */}
+      <motion.nav
+        initial={{ opacity: 0, y: 30 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.4, delay: 0.1 }}
+        className="md:hidden fixed bottom-0 left-0 right-0 z-50 flex justify-center px-3"
+        style={{
+          paddingBottom: "max(12px, env(safe-area-inset-bottom))",
+        }}
       >
-        <div className="flex items-center justify-around h-[56px]">
-          {navLinks.map((link) => (
-            <MobileNavLink
-              key={link.path}
-              link={link}
-              isActive={location.pathname === link.path}
-            />
-          ))}
+        <div className="w-full max-w-[480px] bg-f1-card/95 backdrop-blur-xl border border-f1-border rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.15)]">
+          <div className="flex items-center justify-around h-[64px] px-2">
+            {navLinks.map((link) => (
+              <MobileNavLink
+                key={link.path}
+                link={link}
+                isActive={location.pathname === link.path}
+              />
+            ))}
+          </div>
         </div>
-      </nav>
+      </motion.nav>
     </>
   );
 }
