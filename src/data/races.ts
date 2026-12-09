@@ -377,8 +377,7 @@ export const races: Race[] = [
     circuitSvg: "/circuits/Azerbaijan.svg",
   },
 
-  // R16 — Bahrain (relocated to Sepang, Malaysia)
-  // Winner: Max Verstappen | Pole: Max Verstappen | FL: Max Verstappen
+  
   {
     id: "bahrain-malaysia",
     round: 16,
